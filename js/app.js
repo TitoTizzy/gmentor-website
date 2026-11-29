@@ -97,7 +97,7 @@
         '<div><h3>Contact</h3><ul><li><a href="mailto:mariegmentor@gmail.com">mariegmentor@gmail.com</a></li><li><a href="tel:+12038485807">+1 (203) 848-5807</a></li>' +
         '<li data-i18n data-en="United States · Haiti" data-fr="États-Unis · Haïti" data-kr="Etazini · Ayiti">États-Unis · Haïti</li></ul></div></div>' +
         '<div class="footer-base"><img class="logo-on-dark" src="' + href("assets/mgm-mark-white.png") + '" alt="Marie Gaëlle Mentor" width="46" height="46">' +
-        '<p class="footer-note" data-i18n data-en="© ' + year + ' Marie Mentor Residential Design & Planning LLC — NOT A LICENSED ARCHITECT. Licensed architect in Haiti." data-fr="© ' + year + ' Marie Mentor Residential Design & Planning LLC — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti." data-kr="© ' + year + ' Marie Mentor Residential Design & Planning LLC — NOT A LICENSED ARCHITECT. Achitèk lisansye ann Ayiti.">© ' + year + ' Marie Mentor Residential Design & Planning LLC — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti.</p>' +
+        '<p class="footer-note" data-i18n data-en="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Licensed architect in Haiti." data-fr="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti." data-kr="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Achitèk lisansye ann Ayiti.">© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti.</p>' +
         '<div class="footer-links"><a href="' + href("privacy.html") + '" data-i18n data-en="Privacy" data-fr="Confidentialité" data-kr="Konfidansyalite">Confidentialité</a><a href="' + href("cookies.html") + '">Cookies</a><a href="' + href("legal.html") + '" data-i18n data-en="Legal notice" data-fr="Mentions légales" data-kr="Avi legal">Mentions légales</a></div></div></div>';
     }
   }
@@ -121,7 +121,7 @@
     var title = document.querySelector("[data-practice-title]");
     if (title) title.textContent = labels[locale].title;
     var footerTitle = document.querySelector("[data-footer-title]");
-    if (footerTitle) footerTitle.textContent = "Marie Mentor Residential Design & Planning LLC";
+    if (footerTitle) footerTitle.textContent = "MGM Design Planning & Construction";
     document.querySelectorAll("[data-i18n]").forEach(function (node) {
       var translated = node.dataset[locale] || node.dataset.fr;
       if (translated) node.textContent = translated;
@@ -342,11 +342,11 @@
     var nextProject = localizedProject(published[(published.indexOf(project) + 1) % published.length]);
     project = localizedProject(project);
     var L = locale === "en" ? {
-      project: "Project", location: "Location", year: "Year", type: "Type", program: "Program", gallery: "Photos and drawings", items: "images", back: "All projects", zoom: "Enlarge", next: "Next project", mark: "Marie Mentor Residential Design & Planning", similar: "Planning a similar project?", similarText: "Describe your site, your program and your timeline. Marie Gaëlle Mentor replies personally.", start: "Start a project", portfolio: "Browse the portfolio"
+      project: "Project", location: "Location", year: "Year", type: "Type", program: "Program", gallery: "Photos and drawings", galleryPhotos: "Photos", galleryPlans: "Drawings", items: "images", back: "All projects", zoom: "Enlarge", next: "Next project", mark: "MGM Design Planning & Construction", similar: "Planning a similar project?", similarText: "Describe your site, your program and your timeline. Marie Gaëlle Mentor replies personally.", start: "Start a project", portfolio: "Browse the portfolio"
     } : locale === "kr" ? {
-      project: "Pwojè", location: "Kote", year: "Ane", type: "Kalite", program: "Pwogram", gallery: "Foto ak plan", items: "imaj", back: "Tout pwojè yo", zoom: "Grosi", next: "Pwojè apre a", mark: "Marie Mentor Residential Design & Planning", similar: "Ou gen yon pwojè ki sanble?", similarText: "Dekri teren an, pwogram nan ak kalandriye ou. Marie Gaëlle Mentor reponn ou pèsonèlman.", start: "Kòmanse yon pwojè", portfolio: "Gade pòtfolyo a"
+      project: "Pwojè", location: "Kote", year: "Ane", type: "Kalite", program: "Pwogram", gallery: "Foto ak plan", galleryPhotos: "Foto", galleryPlans: "Plan", items: "imaj", back: "Tout pwojè yo", zoom: "Grosi", next: "Pwojè apre a", mark: "MGM Design Planning & Construction", similar: "Ou gen yon pwojè ki sanble?", similarText: "Dekri teren an, pwogram nan ak kalandriye ou. Marie Gaëlle Mentor reponn ou pèsonèlman.", start: "Kòmanse yon pwojè", portfolio: "Gade pòtfolyo a"
     } : {
-      project: "Projet", location: "Lieu", year: "Année", type: "Typologie", program: "Programme", gallery: "Photos et plans", items: "images", back: "Toutes les réalisations", zoom: "Agrandir", next: "Projet suivant", mark: "Marie Mentor Residential Design & Planning", similar: "Un projet similaire en tête ?", similarText: "Décrivez votre terrain, votre programme et votre calendrier. Marie Gaëlle Mentor vous répond personnellement.", start: "Démarrer un projet", portfolio: "Feuilleter le portfolio"
+      project: "Projet", location: "Lieu", year: "Année", type: "Typologie", program: "Programme", gallery: "Photos et plans", galleryPhotos: "Photos", galleryPlans: "Plans", items: "images", back: "Toutes les réalisations", zoom: "Agrandir", next: "Projet suivant", mark: "MGM Design Planning & Construction", similar: "Un projet similaire en tête ?", similarText: "Décrivez votre terrain, votre programme et votre calendrier. Marie Gaëlle Mentor vous répond personnellement.", start: "Démarrer un projet", portfolio: "Feuilleter le portfolio"
     };
     document.title = project.title + " | Marie Gaëlle Mentor";
     var zoomIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9V4h5M20 15v5h-5M20 4l-6 6M4 20l6-6"/></svg>';
@@ -356,6 +356,8 @@
       var drawing = isDrawingItem(item);
       return '<figure class="project-media' + (drawing ? ' is-drawing' : '') + '"><button type="button" data-gallery-index="' + index + '" aria-label="' + L.zoom + ' : ' + item.alt + '"><img src="' + href("images/" + item.src) + '" alt="' + item.alt + '" loading="eager" decoding="async"><span class="zoom-hint">' + zoomIcon + '<span>' + L.zoom + '</span></span></button><figcaption><span>' + item.label + '</span><b>' + String(index + 1).padStart(2, "0") + ' / ' + total + '</b></figcaption></figure>';
     }).join("");
+    var drawingCount = items.filter(isDrawingItem).length;
+    var galleryTitle = drawingCount === 0 ? L.galleryPhotos : (drawingCount === items.length ? L.galleryPlans : L.gallery);
     var meta = '<div><dt>' + L.location + '</dt><dd>' + ([project.city, project.country].filter(Boolean).join(", ") || "—") + '</dd></div>' +
       (project.year ? '<div><dt>' + L.year + '</dt><dd>' + project.year + '</dd></div>' : '') +
       '<div><dt>' + L.type + '</dt><dd>' + project.type + '</dd></div>' +
@@ -363,7 +365,7 @@
     target.innerHTML = '<section class="project-hero"><img src="' + href("images/" + project.cover) + '" alt="' + project.alt + '" fetchpriority="high" style="view-transition-name:' + vtName(project.slug) + ';view-transition-class:project-image"><div class="project-back"><a href="' + href("projects.html") + '">' + L.back + '</a></div><div class="project-hero-copy"><p class="eyebrow">' + project.type + '</p><h1>' + project.title + '</h1></div></section>' +
       '<div class="container"><section class="project-intro band"><div><p class="eyebrow">' + L.project + '</p><p class="project-lead">' + project.description + '</p></div>' +
       '<dl class="project-meta">' + meta + '<div class="project-meta-mark"><img class="theme-logo" src="' + href("assets/mgm-mark-white.png") + '" alt=""><span>' + L.mark + '</span></div></dl></section>' +
-      '<section class="project-gallery" aria-label="' + L.gallery + '"><div class="gallery-head"><h2>' + L.gallery + '</h2><span>' + items.length + ' ' + L.items + '</span></div>' + gallery + '</section></div>' +
+      '<section class="project-gallery" aria-label="' + galleryTitle + '"><div class="gallery-head"><h2>' + galleryTitle + '</h2><span>' + items.length + ' ' + L.items + '</span></div>' + gallery + '</section></div>' +
       '<section class="cta-band band"><div class="container"><p class="eyebrow">' + project.title + '</p><h2>' + L.similar + '</h2><div class="cta-side"><p>' + L.similarText + '</p><div class="cta-row"><a class="button button-primary button-arrow" href="' + href("contact.html") + '">' + L.start + '</a><a class="button" href="' + href("portfolio.html") + '">' + L.portfolio + '</a></div></div></div></section>' +
       '<a class="project-next" href="' + href("project.html?slug=" + encodeURIComponent(nextProject.slug)) + '" data-vt="' + vtName(nextProject.slug) + '"><img src="' + href("images/" + nextProject.cover) + '" alt="" loading="lazy"><div class="container"><p class="eyebrow">' + L.next + '</p><h2>' + nextProject.title + '</h2></div></a>';
     var lightboxItems = items.map(function (item) { return { src: href("images/" + item.src), alt: item.alt, label: item.label, drawing: isDrawingItem(item) }; });
