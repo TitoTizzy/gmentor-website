@@ -320,6 +320,46 @@
       "featured": true
     },
     {
+      "slug": "maison-3-chambres-les-cayes",
+      "title": "Maison 3 chambres aux Cayes",
+      "country": "Haïti",
+      "city": "Les Cayes",
+      "year": "2017",
+      "type": "Habitat résilient",
+      "program": "3 chambres · 2 salles de bain",
+      "markets": [
+        "ht"
+      ],
+      "cover": "haiti/les-cayes-3br-completed.webp",
+      "alt": "Maison de trois chambres achevée aux Cayes, avec galerie d’entrée et abri couvert",
+      "description": "Une maison de trois chambres et deux salles de bain construite aux Cayes en 2017. Murs en blocs chaînés, cloisons à ossature bois, charpente légère et toiture métallique ; la façade s’organise autour d’une galerie d’entrée couverte et d’un abri attenant.",
+      "gallery": [
+        {
+          "src": "haiti/les-cayes-3br-walls.webp",
+          "alt": "Élévation des murs en blocs sur le chantier des Cayes",
+          "label": "Chantier"
+        },
+        {
+          "src": "haiti/les-cayes-3br-framing.webp",
+          "alt": "Pose des cloisons à ossature bois",
+          "label": "Chantier"
+        },
+        {
+          "src": "haiti/les-cayes-3br-roof.webp",
+          "alt": "Charpente de la toiture en cours de pose",
+          "label": "Chantier"
+        },
+        {
+          "src": "haiti/les-cayes-3br-completed.webp",
+          "alt": "Maison achevée avec galerie d’entrée et abri couvert",
+          "label": "Réalisation",
+          "layout": "full"
+        }
+      ],
+      "published": true,
+      "featured": false
+    },
+    {
       "slug": "contemporary-residence-haiti",
       "title": "Contemporary Residence in Haiti",
       "country": "Haïti",
@@ -334,6 +374,11 @@
       "alt": "Visualisation 3D de la terrasse d’une résidence contemporaine en Haïti",
       "description": "Une résidence contemporaine organisée autour de volumes blancs, de menuiseries sombres, de parements en bois et d’espaces intérieurs largement ouverts. L’entrée et le séjour présentés ici sont réalisés ; la vue de la terrasse et l’étude intérieure sont des visualisations 3D du projet. Les plantations représentent l’intention paysagère et doivent être installées ultérieurement par le propriétaire.",
       "gallery": [
+        {
+          "src": "haiti/contemporary-residence-construction.webp",
+          "alt": "Construction de la résidence contemporaine : murs crépis et échafaudages",
+          "label": "Chantier"
+        },
         {
           "src": "haiti/contemporary-residence-entry-render.webp",
           "alt": "Entrée réalisée avec escalier et parement en bois",
@@ -417,6 +462,11 @@
 
 window.MGM_DATA.projectLocales = {
   en: {
+    "maison-3-chambres-les-cayes": {
+      title: "Three-Bedroom House in Les Cayes", country: "Haiti", type: "Resilient housing", program: "3 bedrooms · 2 bathrooms",
+      alt: "Completed three-bedroom house in Les Cayes with covered entry porch and carport",
+      description: "A three-bedroom, two-bathroom house built in Les Cayes in 2017. Confined block walls, wood-framed partitions, a lightweight roof structure and metal roofing; the facade is organized around a covered entry porch and an attached carport."
+    },
     "beach-house-pierre-payen": {
       title: "Beach House", country: "Haiti", city: "Pierre Payen, Montrouis", type: "Coastal residence", program: "5 bedrooms · 4.5 bathrooms",
       alt: "Beach House built in Pierre Payen, Montrouis, Haiti",
@@ -461,6 +511,11 @@ window.MGM_DATA.projectLocales = {
     }
   },
   kr: {
+    "maison-3-chambres-les-cayes": {
+      title: "Kay 3 chanm Okay", country: "Ayiti", type: "Lojman rezilyan", program: "3 chanm · 2 twalèt",
+      alt: "Kay twa chanm ki fini Okay, ak galri antre kouvri ak abri machin",
+      description: "Yon kay twa chanm ak de twalèt ki bati Okay an 2017. Mi blòk chennen, separasyon an bwa, chapant lejè ak twati metal; fasad la òganize otou yon galri antre kouvri ak yon abri machin ki kole ak kay la."
+    },
     "townhouse-waterbury": {
       title: "Kay an ranje (townhouses)", country: "Etazini", city: "Waterbury, Connecticut", type: "Townhouses", program: "4 inite · 3 chanm / 1 twalèt chak",
       alt: "Kay miltifamilyal estil New England ki fini nan Waterbury, Connecticut",
