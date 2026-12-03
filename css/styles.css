@@ -802,3 +802,5 @@ article.page-shell .page-intro p:last-child { color: var(--muted); }
   .about-facts-top .about-fact, .about-facts-top .about-fact + .about-fact { grid-template-columns: 1fr; gap: .35rem; padding: 1.1rem 0; }
   .about-facts-top .about-fact strong { font-size: clamp(1.9rem, 9vw, 2.4rem); }
 }
+
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
