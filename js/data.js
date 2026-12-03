@@ -5,32 +5,62 @@
     {
       "en": "Residential design & planning in the U.S. · Architecture in Haiti",
       "fr": "Design résidentiel et planification aux États-Unis · Architecture en Haïti",
-      "kr": "Konsepsyon ak planifikasyon rezidansyèl Ozetazini · Achitekti ann Ayiti"
+      "kr": "Konsepsyon ak planifikasyon rezidansyèl Ozetazini · Achitekti ann Ayiti",
+      "desc": {
+        "en": "Plans, elevations and planning for homes, additions and multifamily buildings in the United States; licensed architectural design in Haiti.",
+        "fr": "Plans, élévations et planification pour maisons, extensions et logements multifamiliaux aux États-Unis ; conception architecturale licenciée en Haïti.",
+        "kr": "Plan, elevasyon ak planifikasyon pou kay, ekstansyon ak bilding miltifamilyal Ozetazini; konsepsyon achitekti lisansye ann Ayiti."
+      }
     },
     {
       "en": "Interior design",
       "fr": "Design intérieur",
-      "kr": "Konsepsyon enteryè"
+      "kr": "Konsepsyon enteryè",
+      "desc": {
+        "en": "Layouts, finishes, lighting and furniture that make each room practical and calm.",
+        "fr": "Aménagement, finitions, éclairage et mobilier pour des pièces pratiques et sereines.",
+        "kr": "Amenajman, finisyon, ekleraj ak mèb pou chak pyès vin pratik e trankil."
+      }
     },
     {
       "en": "Renovation",
       "fr": "Rénovation",
-      "kr": "Renovasyon"
+      "kr": "Renovasyon",
+      "desc": {
+        "en": "Upgrading existing homes and buildings while respecting their structure and character.",
+        "fr": "Transformation de maisons et bâtiments existants, dans le respect de leur structure et de leur caractère.",
+        "kr": "Transfòme kay ak bilding ki la deja, san nou pa kraze estrikti ak karaktè yo."
+      }
     },
     {
       "en": "3D visualization",
       "fr": "Rendus et modélisation 3D",
-      "kr": "Rann ak modelizasyon 3D"
+      "kr": "Rann ak modelizasyon 3D",
+      "desc": {
+        "en": "Realistic 3D views to see the project, compare options and decide before building.",
+        "fr": "Vues 3D réalistes pour voir le projet, comparer les options et décider avant de construire.",
+        "kr": "Vi 3D reyalis pou wè pwojè a, konpare opsyon yo epi deside anvan konstriksyon."
+      }
     },
     {
       "en": "Feasibility studies",
       "fr": "Étude de faisabilité",
-      "kr": "Etid posibilite"
+      "kr": "Etid posibilite",
+      "desc": {
+        "en": "Site, budget, regulations and risks reviewed early, so the project starts on solid ground.",
+        "fr": "Terrain, budget, règlements et risques analysés en amont pour démarrer sur des bases solides.",
+        "kr": "Teren, bidjè, règleman ak risk analize davans pou pwojè a kòmanse sou baz solid."
+      }
     },
     {
       "en": "Project coordination",
       "fr": "Coordination de projet",
-      "kr": "Kowòdinasyon pwojè"
+      "kr": "Kowòdinasyon pwojè",
+      "desc": {
+        "en": "One point of contact from drawings to construction: teams, schedule, quality and site follow-up.",
+        "fr": "Un seul interlocuteur des plans au chantier : équipes, calendrier, qualité et suivi d’exécution.",
+        "kr": "Yon sèl moun pou kontakte depi plan yo rive sou chantye a: ekip, kalandriye, kalite ak swivi travay."
+      }
     }
   ],
   "profiles": {
@@ -45,56 +75,10 @@
       "chapterPortraitCaption": "Multifamily building design in Waterbury, Connecticut.",
       "lead": "Marie Gaëlle Mentor arrived in the United States with architectural education and field supervision experience already shaped in Haiti. New York and Connecticut introduced new building cultures, regulations and forms of collaboration, while confirming a central principle of her work: a strong idea succeeds only when it is clearly drawn, responsibly coordinated and well built.",
       "storyTitle": "Building a practice across New York and Connecticut.",
-      "story": [
-        "Her professional chapter in the United States began in Queens in 2003. At PowerHouse Architect, she worked as a draftsperson and learned to translate intentions into disciplined architectural documents. The experience sharpened her eye for proportion and detail while establishing the importance of accuracy: every line on a drawing eventually becomes a decision for a builder, an expense for a client and a lived condition for a family.",
-        "From 2005 to 2006, she continued in a residential design role with MGM Remodeling and Design in New York. Her work expanded into planning and the practical choices that make a home coherent, comfortable and feasible. Her Haitian training remained central to her perspective, while the American context broadened her understanding of local construction methods, permitting expectations and client service.",
-        "In 2006, she joined AWA Design Group P.C. in Stamford, Connecticut. This period brought opportunities to contribute to larger residential developments within a multidisciplinary office. She worked on compositions balancing symmetry, familiar residential forms and contemporary ways of living. Plans, elevations, window assemblies, circulation and landscape relationships were developed as parts of one architectural language.",
-        "She subsequently established MGM Remodeling and Design in Hamden, serving as owner, interior designer and contractor from 2009 to 2010. The practice brought design and execution into direct conversation through homeowner consultation, interior solutions, work coordination and responsibility beyond the drawing set. This experience strengthened both the entrepreneurial dimension of her career and her capacity to guide a project from an initial need to a tangible result.",
-        "Her work as a residential inspector with the Institute of Professional Practice in Woodbridge, from 2010 to 2011, added another essential layer. Examining homes through the lens of codes, safety and compliance reinforced a principle developed through years of site experience: technical rigor supports creativity by protecting occupants, extending a project’s useful life and preserving design quality through construction.",
-        "From 2014 to 2019, she applied this experience as General Manager and Senior Architect at Shelter IT Haiti & USA in Haiti. Since July 2019, her work with New England Outdoor Product has kept her practice close to clients, materials and buildable solutions. Today, MGM Design Planning & Construction brings together residential layouts, floor plans, elevations, additions, renovations and planning documentation, within the limits of applicable law. Marie Gaëlle Mentor is not a licensed architect in the United States.",
-        "Across townhouses, multifamily residences and individual homes, her process begins with the people who will inhabit the space. Clear circulation, useful natural light, durable materials and an exterior identity connected to its context remain consistent priorities. The objective extends beyond producing an image to creating a thoughtful framework for everyday life."
-      ],
-      "facts": [
-        {
-          "value": "30+",
-          "label": "years in design and construction practice"
-        },
-        {
-          "value": "NY + CT",
-          "label": "United States experience"
-        },
-        {
-          "value": "3",
-          "label": "languages: English, French and Creole"
-        }
-      ],
+      "story": ["Marie Gaëlle Mentor began her United States practice in Queens in 2003 as a draftsperson, learning to translate design intentions into disciplined architectural documents. Residential design roles followed in New York and then in Stamford, Connecticut, from individual homes to larger multifamily developments within multidisciplinary teams.", "She later led her own remodeling and interior design practice in Hamden as owner, designer and contractor, then worked as a residential inspector in Woodbridge. Examining homes through codes, safety and compliance reinforced a principle she brings to every project: a good design must also be a sound building.", "Across townhouses, multifamily residences, additions and individual homes, her process begins with the people who will inhabit the space. Clear circulation, useful daylight, durable materials and an exterior identity connected to its context remain constant priorities."],
+      "facts": [],
       "quote": "The best residential design does more than organize space; it gives daily life clarity, comfort and a genuine sense of belonging.",
-      "timeline": [
-        {
-          "title": "1990–1995",
-          "text": "Bachelor's degree in Architecture at GOC University in Port-au-Prince, complemented by studies in movement and spatial environments."
-        },
-        {
-          "title": "2003–2006",
-          "text": "Beginning of her United States practice as a draftsperson at PowerHouse Architect in Queens, followed by residential design work with MGM Remodeling and Design in New York."
-        },
-        {
-          "title": "2006–2008",
-          "text": "Design team member at AWA Design Group in Stamford, contributing to residential plans and larger developments."
-        },
-        {
-          "title": "2009–2011",
-          "text": "Owner, interior designer and contractor at MGM Remodeling and Design in Hamden, followed by residential inspection work in Woodbridge that strengthened her code and compliance experience."
-        },
-        {
-          "title": "2014–2019",
-          "text": "General Manager and Senior Architect at Shelter IT Haiti & USA, coordinating multidisciplinary teams and connecting design decisions with project delivery."
-        },
-        {
-          "title": "2019–Today",
-          "text": "Residential design work with New England Outdoor Product and leadership of MGM Design Planning & Construction."
-        }
-      ],
+      "timeline": [],
       "values": [
         {
           "title": "Residential intelligence",
@@ -116,85 +100,13 @@
       "portrait": "marie-gaelle-mentor-portrait.webp",
       "portraitAlt": "Portrait de l’architecte Marie Gaëlle Mentor portant une tenue jaune",
       "portraitCaption": "Marie Gaëlle Mentor, architecte licenciée en Haïti.",
-      "lead": "Le parcours professionnel de Marie Gaëlle Mentor commence à Port-au-Prince et se développe au contact direct des chantiers, des entreprises, des institutions et des familles. Depuis 1995, sa pratique réunit conception, supervision, coordination et réalisation, avec une attention constante portée à la sécurité, au climat, aux ressources disponibles et à la dignité des usages.",
+      "lead": "Le parcours de Marie Gaëlle Mentor commence à Port-au-Prince et se construit au contact direct des chantiers, des institutions et des familles. Sa pratique réunit conception, supervision, coordination et construction, avec une attention constante aux réalités du terrain.",
       "storyTitle": "Des études d’architecture à la direction de projets.",
-      "story": [
-        "Marie Gaëlle Mentor étudie l’architecture à l’Université GOC de Port-au-Prince de 1990 à 1995. Cette formation lui apporte les outils du dessin, de la composition et de la pensée spatiale, approfondis par une formation complémentaire sur le mouvement et les environnements. Son approche considère très tôt que l’espace n’est jamais abstrait: il accompagne des gestes, des habitudes, une culture et une manière particulière d’habiter.",
-        "À sa sortie de l’université, elle rejoint Gecim Construction comme conceptrice architecturale et superviseure de chantier. De 1995 à 1997, elle confronte les plans aux matériaux, aux délais et au travail quotidien des équipes, puis poursuit ces responsabilités aux Chantiers Nationaux jusqu’en 1999. Ces premières années établissent une discipline durable fondée sur l’observation du terrain, l’anticipation des difficultés et une présence attentive pendant l’exécution.",
-        "De 1999 à 2003, son travail chez Acropole à Pétion-Ville consolide son expérience de conceptrice. Elle y développe une approche résidentielle attentive à l’organisation intérieure, à la lumière, à la ventilation et à la relation entre la maison et son environnement. Cette période prépare également la dimension internationale de son parcours, poursuivie par la suite à New York et au Connecticut tout en maintenant un lien professionnel constant avec Haïti.",
-        "Son expérience haïtienne s’étend progressivement au-delà de l’habitat privé. Son parcours comprend des interventions dans des programmes de shelters, des écoles, des blocs sanitaires, des systèmes d’alimentation en eau potable, des tribunaux de paix, des dispensaires et différents équipements communautaires ou institutionnels. Ces missions imposent des réponses adaptées à des besoins essentiels, à des budgets précis et à des réalités logistiques parfois complexes. Chaque projet y est considéré comme une responsabilité envers ses futurs usagers.",
-        "En 2014, elle assure la direction d’un projet de bâtiment administratif et de clôture pour le Centre d’Art et la FOKAL. D’août 2014 à juillet 2019, elle occupe ensuite les fonctions de Directrice générale et Architecte senior de Shelter IT Haiti & USA. Elle y coordonne les études, les équipes et l’exécution de projets résidentiels, institutionnels et de shelters, avec des interventions documentées à Port-au-Prince, Cap-Haïtien, Limbé, Pierre Payen, Caracol, Port-de-Paix, Jacmel, Léogâne, Les Cayes et dans de nombreuses autres communautés.",
-        "La réhabilitation du COUD du Nord-Est et la réalisation d’un shelter de bureaux d’environ 100 m², en collaboration avec BCE et GPM, comptent parmi les missions représentatives de cette période. Sa contribution couvre la définition architecturale, les plans, la coordination et le suivi de l’exécution. L’extension légère des bureaux de l’UCE répond à une autre problématique: intervenir avec précision, préserver le site et concevoir une structure susceptible d’être démontée. Ces expériences illustrent la diversité des réponses exigées par la pratique architecturale.",
-        "Au fil des années, elle accompagne également des résidences et des équipements à Jacmel, Pétion-Ville, Cap-Haïtien, Fort-Liberté, Vivy Mitchell, Carrefour, Tabarre, Léogâne, La Boule, Thomassin, Bourdon et ailleurs. Maison individuelle, clinique, orphelinat, bureaux, stationnement, boulangerie ou tour de contrôle: chaque typologie conduit à étudier un usage différent et à adapter la méthode au lieu plutôt qu’à imposer une formule.",
-        "En 2020, elle fonde MGM afin de réunir cette expérience au sein d’une structure haïtienne de conception, de supervision et de construction. Architectes, ingénieurs et équipes techniques y travaillent selon une méthode claire: comprendre le site et les besoins, définir une réponse réaliste, coordonner chaque intervenant et défendre la qualité jusqu’à la livraison. Les maisons du Grand Sud, la Beach House de Pierre Payen et les projets institutionnels présentés dans ce portfolio témoignent de cette continuité entre intention architecturale et maîtrise du chantier."
-      ],
-      "facts": [
-        {
-          "value": "1995",
-          "label": "début de pratique en Haïti"
-        },
-        {
-          "value": "2020",
-          "label": "fondation de MGM"
-        },
-        {
-          "value": "10+",
-          "label": "années d’interventions documentées en Haïti"
-        }
-      ],
+      "story": ["Formée en architecture à l’Université GOC de Port-au-Prince (1990–1995), Marie Gaëlle Mentor fait ses débuts sur les chantiers haïtiens comme conceptrice et superviseure. Confronter le dessin aux matériaux, aux délais et au travail des équipes devient le fondement de sa pratique.", "Son expérience s’étend de l’habitat privé aux équipements essentiels : shelters, écoles, blocs sanitaires, systèmes d’eau potable, tribunaux de paix, cliniques et bâtiments institutionnels, notamment dans le cadre de projets menés avec des organisations internationales comme le PNUD.", "De 2014 à 2019, elle dirige Shelter IT Haiti & USA en qualité de Directrice générale et Architecte senior. Depuis 2014, son travail se concentre sur des bâtiments conçus pour résister aux séismes et aux cyclones. Aux Cayes, les maisons parasismiques construites en 2016 ont été les seules constructions restées debout dans toute la zone après le séisme de 2021.", "Aujourd’hui, MGM Design Planning & Construction poursuit cette démarche avec des architectes, des ingénieurs et des équipes techniques : comprendre le site, définir une réponse réaliste, coordonner chaque intervenant et défendre la qualité jusqu’à la livraison."],
+      "facts": [{"value": "30+", "label": "années de pratique en conception et construction"}, {"value": "NY + CT + HA", "label": "expérience aux États-Unis et en Haïti"}, {"value": "3", "label": "langues : anglais, français et créole"}],
       "quote": "Construire en Haïti exige plus qu’une bonne idée: le lieu doit être compris, ses contraintes anticipées et l’intention suivie jusqu’à devenir un ouvrage juste et durable.",
-      "timeline": [
-        {
-          "title": "1990–1995",
-          "text": "Baccalauréat en architecture à l’Université GOC de Port-au-Prince, complété par une étude du mouvement et des environnements spatiaux."
-        },
-        {
-          "title": "1995–1999",
-          "text": "Début de carrière comme conceptrice architecturale et superviseure de chantier chez Gecim Construction, puis exercice des mêmes responsabilités aux Chantiers Nationaux."
-        },
-        {
-          "title": "1999–2003",
-          "text": "Consolidation de sa pratique de la conception résidentielle et de sa mise en œuvre chez Acropole à Pétion-Ville."
-        },
-        {
-          "title": "2003–2011",
-          "text": "Son parcours aux États-Unis enrichit sa pratique haïtienne par l’expérience du dessin technique, des codes, des intérieurs, de l’entreprise et de l’inspection résidentielle."
-        },
-        {
-          "title": "Avril–juillet 2014",
-          "text": "Direction d’un projet de bâtiment administratif et de clôture pour le Centre d’Art et la FOKAL, avec coordination de la conception et de la réalisation."
-        },
-        {
-          "title": "2014–2019",
-          "text": "Direction de projets, d’équipes et de programmes de shelters dans plusieurs régions du pays en qualité de Directrice générale et Architecte senior de Shelter IT Haiti & USA."
-        },
-        {
-          "title": "2019–2020",
-          "text": "Intervention sur la réhabilitation du COUD du Nord-Est et un shelter de bureaux d’environ 100 m², en lien avec BCE et GPM, des plans au suivi d’exécution."
-        },
-        {
-          "title": "2020",
-          "text": "Conception et suivi de l’extension légère des bureaux de l’UCE, une intervention pensée pour préserver le site et pouvoir être démontée."
-        },
-        {
-          "title": "Depuis 2020",
-          "text": "Fondation et direction de MGM, une pratique engagée dans la conception, la supervision, la construction et l’habitat résilient sur le territoire haïtien."
-        }
-      ],
-      "values": [
-        {
-          "title": "Résilience constructive",
-          "text": "Les solutions proposées tiennent compte des risques sismiques et cycloniques, des matériaux disponibles et de la pérennité des ouvrages."
-        },
-        {
-          "title": "Maîtrise du terrain",
-          "text": "La coordination repose sur une expérience directe des équipes, de la qualité d’exécution et des contraintes logistiques propres à chaque site."
-        },
-        {
-          "title": "Architecture humaine",
-          "text": "Les espaces sont conçus en fonction des habitudes, du climat, de la communauté et du sentiment d’habiter pleinement un lieu."
-        }
-      ]
+      "timeline": [{"title": "1990–1995", "text": "Licence en architecture à l’Université GOC de Port-au-Prince."}, {"title": "1995–2003", "text": "Conception architecturale et supervision de chantiers en Haïti, de l’habitat résidentiel aux ouvrages publics."}, {"title": "2003–2011", "text": "Pratique aux États-Unis, à New York et au Connecticut : dessin technique, conception résidentielle, intérieurs, entreprise et inspection."}, {"title": "2014–2019", "text": "Directrice générale et Architecte senior de Shelter IT Haiti & USA : programmes de shelters et bâtiments parasismiques à travers le pays."}, {"title": "2016", "text": "Maisons parasismiques aux Cayes, seules constructions restées debout dans la zone après le séisme de 2021."}, {"title": "2020", "text": "Extension légère et démontable des bureaux de l’UCE."}, {"title": "Aujourd’hui", "text": "Direction de MGM Design Planning & Construction, entre Haïti, New York et le Connecticut."}],
+      "values": [{"title": "Résilience constructive", "text": "Les solutions proposées tiennent compte des risques sismiques et cycloniques, des matériaux disponibles et de la pérennité des ouvrages."}, {"title": "Maîtrise du terrain", "text": "La coordination repose sur une expérience directe des équipes, de la qualité d’exécution et des contraintes logistiques propres à chaque site."}, {"title": "Des espaces pensés pour la vie", "text": "Les espaces sont conçus en fonction des habitudes, du climat, de la communauté et du sentiment d’habiter pleinement un lieu."}]
     }
   },
   "projects": [
@@ -285,6 +197,11 @@
           "label": "Chantier"
         },
         {
+          "src": "haiti/beach-house-team-stair.webp",
+          "alt": "Équipe de chantier en casques et gilets pendant la pose de l’escalier",
+          "label": "Chantier"
+        },
+        {
           "src": "haiti/beach-house-patio-v2.webp",
           "alt": "Galerie couverte de la Beach House",
           "label": "Réalisation"
@@ -303,11 +220,6 @@
           "src": "haiti/beach-house-window-view-v2.webp",
           "alt": "Baie ouverte sur la mer",
           "label": "Vue intérieure"
-        },
-        {
-          "src": "haiti/beach-house-floor-plan-wm.webp",
-          "alt": "Plan de la Beach House",
-          "label": "Plan"
         }
       ],
       "published": true,
@@ -329,8 +241,8 @@
       "description": "Une structure légère conçue au-dessus d’une piscine existante, avec la possibilité d’être démontée si le site devait être restauré. Le projet préserve les arbres et arbustes voisins tout en répondant aux contraintes d’accès et d’implantation.",
       "gallery": [
         {
-          "src": "haiti/uce-framing-interior-v2.webp",
-          "alt": "Ossature bois intérieure de l’extension UCE",
+          "src": "haiti/uce-team-review.webp",
+          "alt": "Revue des plans sur le chantier de l’UCE avec l’équipe en casques et gilets",
           "label": "Chantier"
         },
         {
@@ -338,11 +250,7 @@
           "alt": "Ossature bois extérieure de l’extension UCE",
           "label": "Chantier"
         },
-        {
-          "src": "haiti/uce-construction-v2.webp",
-          "alt": "Pose du revêtement extérieur de l’extension UCE",
-          "label": "Chantier"
-        },
+
         {
           "src": "haiti/uce-completed-v2.webp",
           "alt": "Extension UCE achevée et cour",
@@ -374,24 +282,19 @@
     },
     {
       "slug": "maisons-grand-sud",
-      "title": "Maisons parasismiques du Grand Sud",
+      "title": "Maisons parasismiques en Haïti",
       "country": "Haïti",
       "city": "Les Cayes",
-      "year": "2021",
+      "year": "2016",
       "type": "Habitat résilient",
       "markets": [
         "ht"
       ],
       "cover": "haiti/grand-sud-cover.webp",
       "alt": "Maison avec galerie réalisée aux Cayes, Haïti",
-      "description": "Une proposition de maisons de deux à quatre chambres pensée pour les zones exposées aux séismes et aux cyclones. Les modèles associent organisation compacte, galerie, matériaux adaptés et principes de maçonnerie chaînée.",
+      "description": "Des maisons de deux à quatre chambres conçues pour les zones exposées aux séismes et aux cyclones, construites aux Cayes en 2016. Les modèles associent organisation compacte, galerie, matériaux adaptés et principes de maçonnerie chaînée. Lors du séisme du 14 août 2021, ces maisons ont été les seules constructions restées debout dans toute la zone.",
       "gallery": [
-        {
-          "src": "haiti/grand-sud-house-green.webp",
-          "alt": "Maison verte réalisée aux Cayes",
-          "label": "Réalisation",
-          "layout": "full"
-        },
+
         {
           "src": "haiti/grand-sud-construction.webp",
           "alt": "Maison en cours de construction aux Cayes",
@@ -419,17 +322,17 @@
       "cover": "haiti/contemporary-residence-terrace-render.webp",
       "coverFullPage": true,
       "alt": "Visualisation 3D de la terrasse d’une résidence contemporaine en Haïti",
-      "description": "Une étude résidentielle contemporaine organisée autour de volumes blancs, de menuiseries sombres, de parements en bois et d’espaces intérieurs largement ouverts. Les vues extérieures sont des visualisations 3D du projet, et la photo du séjour présente l’intérieur réalisé. Les plantations représentent l’intention paysagère et doivent être installées ultérieurement par le propriétaire.",
+      "description": "Une résidence contemporaine organisée autour de volumes blancs, de menuiseries sombres, de parements en bois et d’espaces intérieurs largement ouverts. L’entrée et le séjour présentés ici sont réalisés ; la vue de la terrasse et l’étude intérieure sont des visualisations 3D du projet. Les plantations représentent l’intention paysagère et doivent être installées ultérieurement par le propriétaire.",
       "gallery": [
         {
           "src": "haiti/contemporary-residence-entry-render.webp",
-          "alt": "Visualisation 3D de l’entrée et du parement en bois",
-          "label": "Étude 3D · entrée"
+          "alt": "Entrée réalisée avec escalier et parement en bois",
+          "label": "Entrée"
         },
         {
           "src": "haiti/contemporary-residence-interior-render.webp",
           "alt": "Visualisation 3D de l’espace de vie intérieur",
-          "label": "Étude 3D · intérieur"
+          "label": "Étude 3D"
         },
         {
           "src": "haiti/contemporary-residence-living-room.webp",
@@ -445,7 +348,7 @@
       "title": "Two-Level Residential Addition",
       "country": "United States",
       "city": "New Britain, Connecticut",
-      "year": "2026",
+      "year": "2025",
       "type": "Residential renovation",
       "markets": [
         "us"
@@ -461,9 +364,9 @@
           "label": "Front elevation"
         },
         {
-          "src": "usa/two-level-residential-addition-cad-wm.webp",
-          "alt": "CAD elevation study of the two-level porch and stairs",
-          "label": "CAD development"
+          "src": "usa/two-level-residential-addition-built.webp",
+          "alt": "Completed two-level porch, stairs and exterior access addition",
+          "label": "Completed"
         }
       ],
       "published": true,
@@ -515,14 +418,14 @@ window.MGM_DATA.projectLocales = {
       description: "A lightweight structure designed above an existing swimming pool, with the option of being dismantled if the site needed to be restored. The project preserves nearby trees and shrubs while responding carefully to access and siting constraints."
     },
     "maisons-grand-sud": {
-      title: "Earthquake-Resistant Homes in the Grand Sud", country: "Haiti", city: "Les Cayes", type: "Resilient housing",
+      title: "Earthquake-Resistant Homes in Haiti", country: "Haiti", city: "Les Cayes", type: "Resilient housing",
       alt: "House with a veranda completed in Les Cayes, Haiti",
-      description: "A family of two- to four-bedroom homes designed for areas exposed to earthquakes and hurricanes. The models combine compact planning, shaded verandas, appropriate materials and confined-masonry principles."
+      description: "Two- to four-bedroom homes designed for areas exposed to earthquakes and hurricanes, built in Les Cayes in 2016. The models combine compact planning, shaded verandas, appropriate materials and confined-masonry principles. In the August 14, 2021 earthquake, these homes were the only buildings left standing in the entire area."
     },
     "contemporary-residence-haiti": {
       title: "Contemporary Residence in Haiti", country: "Haiti", type: "Private residence",
       alt: "3D visualization of a contemporary residence terrace in Haiti",
-      description: "A contemporary residential study organized around white volumes, dark frames, wood cladding and generously open interiors. The exterior views are 3D visualizations of the design, and the living room photo shows the completed interior. The planting represents the landscape intention and is planned for later installation by the owner."
+      description: "A contemporary residence organized around white volumes, dark frames, wood cladding and generously open interiors. The entrance and living room shown here are completed work; the terrace view and the interior study are 3D visualizations of the design. The planting represents the landscape intention and is planned for later installation by the owner."
     }
   },
   fr: {
@@ -534,7 +437,7 @@ window.MGM_DATA.projectLocales = {
     "contemporary-residence-haiti": {
       title: "Résidence contemporaine en Haïti", country: "Haïti", type: "Résidence privée",
       alt: "Visualisation 3D de la terrasse d’une résidence contemporaine en Haïti",
-      description: "Une étude résidentielle contemporaine organisée autour de volumes blancs, de menuiseries sombres, de parements en bois et d’espaces intérieurs largement ouverts. Ces images sont des visualisations 3D du projet : les plantations représentent l’intention paysagère et doivent être installées ultérieurement par le propriétaire."
+      description: "Une résidence contemporaine organisée autour de volumes blancs, de menuiseries sombres, de parements en bois et d’espaces intérieurs largement ouverts. L’entrée et le séjour présentés ici sont réalisés ; la vue de la terrasse et l’étude intérieure sont des visualisations 3D du projet. Les plantations représentent l’intention paysagère et doivent être installées ultérieurement par le propriétaire."
     },
     "two-level-residential-addition": {
       title: "Extension résidentielle sur deux niveaux", country: "États-Unis", type: "Rénovation résidentielle",
@@ -564,14 +467,14 @@ window.MGM_DATA.projectLocales = {
       description: "Yon estrikti lejè ki fèt anlè yon pisin ki te deja la, avèk posiblite pou demonte li si sit la ta dwe retabli. Pwojè a pwoteje pyebwa ak plant ki toupre yo pandan li reponn ak presizyon ak kontrent aksè ak anplasman."
     },
     "maisons-grand-sud": {
-      title: "Kay ki reziste tranblemanntè nan Gran Sid", country: "Ayiti", city: "Okay", type: "Lojman rezilyan",
+      title: "Kay ki reziste tranblemanntè ann Ayiti", country: "Ayiti", city: "Okay", type: "Lojman rezilyan",
       alt: "Kay ak galri ki reyalize Okay, Ayiti",
-      description: "Yon seri kay de rive kat chanm ki fèt pou zòn ki ekspoze ak tranblemanntè ak siklòn. Modèl yo mete ansanm yon plan konpak, galri, materyo adapte ak prensip masonri chennen."
+      description: "Kay de rive kat chanm ki fèt pou zòn ki ekspoze ak tranblemanntè ak siklòn, ki bati Okay an 2016. Modèl yo mete ansanm yon plan konpak, galri, materyo adapte ak prensip masonri chennen. Pandan tranblemanntè 14 out 2021 la, kay sa yo se sèl bilding ki te rete kanpe nan tout zòn nan."
     },
     "contemporary-residence-haiti": {
       title: "Rezidans kontanporen ann Ayiti", country: "Ayiti", type: "Rezidans prive",
       alt: "Vizyalizasyon 3D teras yon rezidans kontanporen ann Ayiti",
-      description: "Yon etid rezidansyèl kontanporen ki òganize ak volim blan, ankadreman fonse, revètman bwa ak espas enteryè ki ouvè anpil. Vi deyò yo se vizyalizasyon 3D pwojè a, epi foto salon an montre enteryè ki fini an. Plant yo montre entansyon amenajman peyizaj la epi pwopriyetè a prevwa mete yo pita."
+      description: "Yon rezidans kontanporen ki òganize ak volim blan, ankadreman fonse, revètman bwa ak espas enteryè ki ouvè anpil. Antre a ak salon an ki parèt la a se travay ki fini; vi teras la ak etid enteryè a se vizyalizasyon 3D pwojè a. Plant yo montre entansyon amenajman peyizaj la epi pwopriyetè a prevwa mete yo pita."
     },
     "two-level-residential-addition": {
       title: "Ekstansyon rezidansyèl sou de nivo", country: "Etazini", type: "Renovasyon rezidansyèl",
@@ -594,36 +497,13 @@ window.MGM_DATA.profileLocales = {
       title: "In Haiti, architecture conceived on paper and proven in the field.",
       portraitAlt: "Portrait of architect Marie Gaëlle Mentor wearing yellow",
       portraitCaption: "Marie Gaëlle Mentor, licensed architect in Haiti.",
-      lead: "Marie Gaëlle Mentor's professional journey began in Port-au-Prince and developed through direct contact with construction sites, companies, institutions and families. Since 1995, her practice has brought together design, supervision, coordination and delivery, with sustained attention to safety, climate, available resources and the dignity of use.",
+      lead: "Marie Gaëlle Mentor's professional journey began in Port-au-Prince and grew through direct contact with construction sites, institutions and families. Her practice brings together design, supervision, coordination and construction, with constant attention to conditions on the ground.",
       storyTitle: "From architectural studies to project leadership.",
-      story: [
-        "Marie Gaëlle Mentor studied architecture at GOC University in Port-au-Prince from 1990 to 1995. Her education developed her command of drawing, composition and spatial thinking, complemented by studies of movement and environments. From the outset, her work treated space as a setting for gestures, habits, culture and distinct ways of living.",
-        "After graduating, she joined Gecim Construction as an architectural designer and site supervisor. From 1995 to 1997, she tested drawings against materials, schedules and the daily work of building teams, then continued those responsibilities at Chantiers Nationaux through 1999. These formative years established a lasting discipline rooted in observation, anticipation and attentive presence during construction.",
-        "From 1999 to 2003, her work at Acropole in Pétion-Ville consolidated her residential design experience. She developed an approach attentive to interior organization, daylight, ventilation and the relationship between a home and its surroundings. This period also prepared the international dimension of her career in New York and Connecticut while maintaining a continuous professional connection with Haiti.",
-        "Her Haitian experience gradually expanded beyond private housing to shelters, schools, sanitation blocks, drinking-water systems, courthouses, clinics and community or institutional facilities. Each commission called for responses adapted to essential needs, precise budgets and complex logistical realities, with every project treated as a responsibility toward its future users.",
-        "In 2014, she directed an administrative building and enclosure project for the Centre d'Art and FOKAL. From August 2014 to July 2019, she served as General Manager and Senior Architect of Shelter IT Haiti & USA, coordinating studies, teams and delivery for residential, institutional and shelter projects in Port-au-Prince, Cap-Haïtien, Limbé, Pierre Payen, Caracol, Port-de-Paix, Jacmel, Léogâne, Les Cayes and many other communities.",
-        "Representative assignments include the rehabilitation of the North-East COUD and an approximately 100-square-metre office shelter developed with BCE and GPM. The lightweight UCE office extension addressed another challenge: intervening precisely, preserving the site and creating a structure that could be dismantled. These projects demonstrate the breadth of responses required by architectural practice.",
-        "Over the years, she also guided residences and facilities in Jacmel, Pétion-Ville, Cap-Haïtien, Fort-Liberté, Vivy Mitchell, Carrefour, Tabarre, Léogâne, La Boule, Thomassin and Bourdon. Homes, clinics, orphanages, offices, parking facilities, bakeries and control towers each required a method adapted to the place rather than a fixed formula.",
-        "In 2020, she founded MGM to unite this experience within a Haitian design, supervision and construction practice. Architects, engineers and technical teams work through a clear method: understand the site and needs, define a realistic response, coordinate every participant and defend quality through completion."
-      ],
-      facts: [{ value: "1995", label: "beginning of practice in Haiti" }, { value: "2020", label: "MGM founded" }, { value: "10+", label: "years of documented work in Haiti" }],
+      story: ["Trained in architecture at GOC University in Port-au-Prince (1990–1995), Marie Gaëlle Mentor began her career on Haitian construction sites as a designer and site supervisor. Testing drawings against materials, schedules and the daily work of building teams became the foundation of her practice.", "Her experience extends from private homes to essential facilities: shelters, schools, sanitation blocks, drinking-water systems, courthouses, clinics and institutional buildings, including projects carried out with international organizations such as UNDP.", "From 2014 to 2019, she led Shelter IT Haiti & USA as General Manager and Senior Architect. Since 2014, her work has focused on buildings designed to withstand earthquakes and hurricanes. In Les Cayes, the earthquake-resistant homes built in 2016 were the only buildings left standing in the entire area after the 2021 earthquake.", "Today, MGM Design Planning & Construction carries this approach forward with architects, engineers and technical teams: understand the site, define a realistic response, coordinate every contributor and protect quality through delivery."],
+      facts: [{"value": "30+", "label": "years in design and construction practice"}, {"value": "NY + CT + HA", "label": "experience in the United States and Haiti"}, {"value": "3", "label": "languages: English, French and Creole"}],
       quote: "Building in Haiti requires more than a good idea: the place must be understood, its constraints anticipated and the intention followed until it becomes a fitting, durable work.",
-      timeline: [
-        { title: "1990–1995", text: "Bachelor's degree in Architecture at GOC University in Port-au-Prince, complemented by the study of movement and spatial environments." },
-        { title: "1995–1999", text: "Architectural designer and site supervisor at Gecim Construction, followed by the same responsibilities at Chantiers Nationaux." },
-        { title: "1999–2003", text: "Residential design and implementation experience consolidated at Acropole in Pétion-Ville." },
-        { title: "2003–2011", text: "United States experience enriched her Haitian practice through technical drafting, codes, interiors, contracting and residential inspection." },
-        { title: "April–July 2014", text: "Leadership of an administrative building and enclosure project for the Centre d'Art and FOKAL." },
-        { title: "2014–2019", text: "Leadership of projects, teams and shelter programs across Haiti as General Manager and Senior Architect of Shelter IT Haiti & USA." },
-        { title: "2019–2020", text: "Rehabilitation of the North-East COUD and development of an office shelter with BCE and GPM." },
-        { title: "2020", text: "Design and supervision of the lightweight UCE office extension, conceived to preserve the site and remain removable." },
-        { title: "Since 2020", text: "Founder and director of MGM, active in design, supervision, construction and resilient housing in Haiti." }
-      ],
-      values: [
-        { title: "Constructive resilience", text: "Solutions account for seismic and hurricane risk, available materials and the long-term durability of every structure." },
-        { title: "Command of the field", text: "Coordination is grounded in direct experience of teams, workmanship and the logistical constraints of each site." },
-        { title: "Human architecture", text: "Spaces respond to habits, climate, community and the full experience of inhabiting a place." }
-      ]
+      timeline: [{"title": "1990–1995", "text": "Bachelor's degree in Architecture at GOC University in Port-au-Prince."}, {"title": "1995–2003", "text": "Architectural design and site supervision in Haiti, from residential work to public projects."}, {"title": "2003–2011", "text": "Practice in the United States, in New York and Connecticut: technical drafting, residential design, interiors, contracting and inspection."}, {"title": "2014–2019", "text": "General Manager and Senior Architect of Shelter IT Haiti & USA: shelter programs and earthquake-resistant buildings across the country."}, {"title": "2016", "text": "Earthquake-resistant homes in Les Cayes, the only buildings left standing in the area after the 2021 earthquake."}, {"title": "2020", "text": "Lightweight, removable extension of the UCE offices."}, {"title": "Today", "text": "Leading MGM Design Planning & Construction between Haiti, New York and Connecticut."}],
+      values: [{"title": "Constructive resilience", "text": "Solutions account for seismic and hurricane risk, available materials and the long-term durability of every structure."}, {"title": "Command of the field", "text": "Coordination is grounded in direct experience of teams, workmanship and the logistical constraints of each site."}, {"title": "Spaces designed for daily life", "text": "Spaces respond to habits, climate, community and the full experience of inhabiting a place."}]
     }
   },
   fr: {
@@ -635,25 +515,10 @@ window.MGM_DATA.profileLocales = {
       portraitCaption: "Marie Gaëlle Mentor, dirigeante de MGM Design Planning & Construction. NOT A LICENSED ARCHITECT.",
       lead: "Marie Gaëlle Mentor arrive aux États-Unis avec une formation en architecture et une expérience du suivi de chantier déjà forgées en Haïti. New York et le Connecticut lui font découvrir de nouvelles cultures constructives, réglementations et formes de collaboration, tout en confirmant un principe central: une idée forte réussit lorsqu'elle est clairement dessinée, coordonnée avec responsabilité et bien construite.",
       storyTitle: "Construire une pratique entre New York et le Connecticut.",
-      story: [
-        "Son parcours professionnel aux États-Unis débute dans le Queens en 2003. Chez PowerHouse Architect, elle exerce comme dessinatrice et apprend à traduire les intentions en documents architecturaux rigoureux. Cette expérience affine son regard sur les proportions et le détail, tout en établissant l'importance de la précision.",
-        "De 2005 à 2006, elle poursuit dans une fonction de conception résidentielle chez MGM Remodeling and Design à New York. Son rôle s'étend à la planification et aux choix pratiques qui rendent un logement cohérent, confortable et réalisable.",
-        "En 2006, elle rejoint AWA Design Group P.C. à Stamford. Elle contribue à des ensembles résidentiels plus importants au sein d’une équipe multidisciplinaire. Plans, élévations, ouvertures, circulations et relations paysagères sont développés comme les éléments d'un même langage architectural.",
-        "Elle fonde ensuite MGM Remodeling and Design à Hamden, où elle exerce comme propriétaire, designer d'intérieur et entrepreneure de 2009 à 2010. Cette pratique met conception et réalisation en dialogue direct et renforce à la fois la dimension entrepreneuriale de son parcours et sa capacité à conduire un projet jusqu'à un résultat concret.",
-        "Son travail d'inspectrice résidentielle à l'Institute of Professional Practice de Woodbridge, de 2010 à 2011, ajoute une dimension essentielle. L'examen des logements sous l'angle des codes, de la sécurité et de la conformité confirme que la rigueur technique soutient la créativité en protégeant les occupants et la qualité du projet.",
-        "De 2014 à 2019, elle mobilise cette expérience en Haïti comme Directrice générale et Architecte senior de Shelter IT Haiti & USA. Depuis juillet 2019, son activité chez New England Outdoor Product maintient sa pratique au contact des clients, des matériaux et des solutions constructibles. Aujourd'hui, MGM Design Planning & Construction réunit plans résidentiels, plans d'étage, élévations, extensions, rénovations et documents de planification, dans les limites prévues par la loi. Marie Gaëlle Mentor n'est pas architecte licenciée aux États-Unis.",
-        "Dans les maisons mitoyennes, les résidences multifamiliales et les maisons individuelles, sa méthode part toujours de celles et ceux qui habiteront les lieux. Circulations claires, lumière naturelle, matériaux durables et identité extérieure liée au contexte restent des priorités constantes."
-      ],
-      facts: [{ value: "30+", label: "années en conception et construction" }, { value: "NY + CT", label: "expérience aux États-Unis" }, { value: "3", label: "langues: anglais, français et créole" }],
+      story: ["Son parcours aux États-Unis débute dans le Queens en 2003 comme dessinatrice : elle y apprend à traduire les intentions de conception en documents architecturaux rigoureux. Suivent des fonctions de conception résidentielle à New York puis à Stamford, au Connecticut, de la maison individuelle aux ensembles multifamiliaux, au sein d’équipes pluridisciplinaires.", "Elle dirige ensuite sa propre activité de rénovation et de design d’intérieur à Hamden, comme propriétaire, designer et entrepreneure, puis exerce comme inspectrice résidentielle à Woodbridge. L’examen des logements sous l’angle des codes, de la sécurité et de la conformité renforce un principe qu’elle applique à chaque projet : un bon dessin doit aussi être un bâtiment solide.", "Dans les maisons de ville, les résidences multifamiliales, les extensions et les maisons individuelles, sa méthode part toujours de celles et ceux qui habiteront les lieux. Circulations claires, lumière naturelle, matériaux durables et identité extérieure liée au contexte restent ses priorités."],
+      facts: [],
       quote: "Le meilleur design résidentiel ne se limite pas à organiser l'espace; il apporte au quotidien clarté, confort et véritable sentiment d'appartenance.",
-      timeline: [
-        { title: "1990–1995", text: "Baccalauréat en architecture à l'Université GOC de Port-au-Prince, complété par des études sur le mouvement et les environnements spatiaux." },
-        { title: "2003–2006", text: "Début de sa pratique américaine comme dessinatrice chez PowerHouse Architect dans le Queens, puis comme conceptrice chez MGM Remodeling and Design à New York." },
-        { title: "2006–2008", text: "Membre de l’équipe de conception chez AWA Design Group à Stamford, avec une contribution à des plans et ensembles résidentiels." },
-        { title: "2009–2011", text: "Propriétaire, designer d'intérieur et entrepreneure chez MGM Remodeling and Design à Hamden, puis inspectrice résidentielle à Woodbridge." },
-        { title: "2014–2019", text: "Directrice générale et Architecte senior de Shelter IT Haiti & USA, avec coordination d'équipes pluridisciplinaires." },
-        { title: "2019–Aujourd'hui", text: "Travail de design résidentiel chez New England Outdoor Product et direction de MGM Design Planning & Construction." }
-      ],
+      timeline: [],
       values: [
         { title: "Intelligence résidentielle", text: "Les plans sont conçus autour des circulations, de la lumière, du confort et des usages réels, au-delà de la seule apparence." },
         { title: "Clarté technique", text: "Dessins, codes, matériaux et exigences de construction sont coordonnés afin que l'intention reste lisible à chaque étape." },
@@ -664,41 +529,22 @@ window.MGM_DATA.profileLocales = {
   kr: {
     ht: {
       eyebrow: "Achitèk lisansye ann Ayiti", title: "Ann Ayiti, yon achitekti ki fèt sou papye epi ki verifye sou teren.", portraitAlt: "Pòtrè achitèk Marie Gaëlle Mentor ak yon rad jòn", portraitCaption: "Marie Gaëlle Mentor, achitèk lisansye ann Ayiti.",
-      lead: "Pakou pwofesyonèl Marie Gaëlle Mentor kòmanse Pòtoprens epi li devlope nan kontak dirèk ak chantye, antrepriz, enstitisyon ak fanmi. Depi 1995, pratik li reyini konsepsyon, sipèvizyon, kowòdinasyon ak realizasyon, avèk atansyon sou sekirite, klima, resous ki disponib ak diyite moun k ap itilize espas yo.",
+      lead: "Pakou pwofesyonèl Marie Gaëlle Mentor kòmanse Pòtoprens epi li devlope nan kontak dirèk ak chantye, enstitisyon ak fanmi. Pratik li reyini konsepsyon, sipèvizyon, kowòdinasyon ak konstriksyon, ak atansyon konstan sou reyalite teren an.",
       storyTitle: "Soti nan etid achitekti rive nan direksyon pwojè.",
-      story: [
-        "Marie Gaëlle Mentor etidye achitekti nan Inivèsite GOC Pòtoprens ant 1990 ak 1995. Fòmasyon sa a ba li zouti desen, konpozisyon ak refleksyon sou espas, ansanm ak etid sou mouvman ak anviwònman. Depi nan kòmansman, li konsidere espas kòm yon pati nan lavi, abitid ak kilti moun.",
-        "Lè li fini inivèsite, li antre nan Gecim Construction kòm konseptris achitekti ak sipèvizè chantye. Ant 1995 ak 1997, li konpare plan yo ak materyo, delè ak travay ekip yo, epi li kontinye menm responsabilite yo nan Chantiers Nationaux jiska 1999.",
-        "Ant 1999 ak 2003, travay li nan Acropole, Petyonvil, ranfòse eksperyans li nan konsepsyon rezidansyèl. Li devlope yon metòd ki pran an kont òganizasyon enteryè, limyè, vantilasyon ak relasyon kay la ak anviwònman li.",
-        "Eksperyans li ann Ayiti grandi pi lwen pase kay prive. Li travay sou abri, lekòl, blòk sanitè, sistèm dlo potab, tribinal de pè, dispansè ak lòt ekipman kominotè oswa enstitisyonèl. Chak pwojè se yon responsabilite anvè moun ki pral sèvi avè l.",
-        "An 2014, li dirije yon pwojè bilding administratif ak kloti pou Centre d'Art ak FOKAL. Soti dawout 2014 rive jiyè 2019, li se Direktris jeneral ak Achitèk senior nan Shelter IT Haiti & USA, kote li kowòdone etid, ekip ak realizasyon pwojè nan anpil kominote atravè peyi a.",
-        "Reyabilitasyon COUD Nòdès la, yon abri biwo anviwon 100 m² ak ekstansyon lejè biwo UCE yo montre divèsite travay sa a. Kontribisyon li kouvri definisyon achitekti, plan, kowòdinasyon ak swivi egzekisyon.",
-        "Pandan ane yo, li akonpaye tou rezidans ak ekipman nan Jakmèl, Petyonvil, Okap, Fòlibète, Vivy Mitchell, Kafou, Taba, Leyogàn, Laboul, Tomasen ak Boudon. Chak tip pwojè mande pou metòd la adapte ak kote a.",
-        "An 2020, li fonde MGM pou reyini eksperyans sa yo nan yon estrikti ayisyèn pou konsepsyon, sipèvizyon ak konstriksyon. Metòd la klè: konprann sit la ak bezwen yo, pwopoze yon repons reyalis, kowòdone ekip yo epi defann kalite jouk livrezon."
-      ],
-      facts: [{ value: "1995", label: "kòmansman pratik ann Ayiti" }, { value: "2020", label: "fondasyon MGM" }, { value: "10+", label: "ane travay dokimante ann Ayiti" }],
+      story: ["Marie Gaëlle Mentor etidye achitekti nan Inivèsite GOC Pòtoprens (1990–1995), epi li kòmanse karyè li sou chantye ann Ayiti kòm konseptris ak sipèvizè. Konpare desen an ak materyo, delè ak travay ekip yo vin fondasyon pratik li.", "Eksperyans li soti nan kay prive rive nan ekipman esansyèl: abri, lekòl, blòk sanitè, sistèm dlo potab, tribinal de pè, klinik ak bilding enstitisyonèl, sitou nan pwojè ak òganizasyon entènasyonal tankou PNUD.", "Ant 2014 ak 2019, li dirije Shelter IT Haiti & USA kòm Direktris jeneral ak Achitèk senior. Depi 2014, travay li konsantre sou bilding ki fèt pou reziste tranblemanntè ak siklòn. Okay, kay parasismik ki te bati an 2016 yo se sèl bilding ki te rete kanpe nan tout zòn nan apre tranblemanntè 2021 la.", "Jodi a, MGM Design Planning & Construction kontinye menm demach la ak achitèk, enjenyè ak ekip teknik: konprann sit la, defini yon repons reyalis, kowòdone chak entèvenan epi defann kalite a jiska livrezon."],
+      facts: [{"value": "30+", "label": "ane pratik nan konsepsyon ak konstriksyon"}, {"value": "NY + CT + HA", "label": "eksperyans Ozetazini ak ann Ayiti"}, {"value": "3", "label": "lang: angle, franse ak kreyòl"}],
       quote: "Bati ann Ayiti mande plis pase yon bon lide: fòk yo konprann kote a, prevwa kontrent li yo epi swiv entansyon an jouk li tounen yon travay ki jis ak dirab.",
-      timeline: [
-        { title: "1990–1995", text: "Lisans nan achitekti nan Inivèsite GOC Pòtoprens, avèk etid sou mouvman ak anviwònman espasyal." }, { title: "1995–1999", text: "Konseptris achitekti ak sipèvizè chantye nan Gecim Construction, apre sa nan Chantiers Nationaux." }, { title: "1999–2003", text: "Eksperyans nan konsepsyon rezidansyèl ranfòse nan Acropole, Petyonvil." }, { title: "2003–2011", text: "Eksperyans Etazini ajoute desen teknik, kòd, enteryè, antrepriz ak enspeksyon rezidansyèl nan pratik li." }, { title: "Avril–jiyè 2014", text: "Direksyon pwojè bilding administratif ak kloti pou Centre d'Art ak FOKAL." }, { title: "2014–2019", text: "Direksyon pwojè, ekip ak pwogram abri kòm Direktris jeneral ak Achitèk senior Shelter IT Haiti & USA." }, { title: "2019–2020", text: "Reyabilitasyon COUD Nòdès la ak realizasyon yon abri biwo avèk BCE ak GPM." }, { title: "2020", text: "Konsepsyon ak swivi ekstansyon lejè biwo UCE yo." }, { title: "Depi 2020", text: "Fondasyon ak direksyon MGM nan konsepsyon, sipèvizyon, konstriksyon ak lojman rezilyan." }
-      ],
-      values: [{ title: "Rezilyans konstriktif", text: "Solisyon yo pran an kont risk sismik ak siklonik, materyo ki disponib ak dirabilite travay la." }, { title: "Metriz teren", text: "Kowòdinasyon an baze sou eksperyans dirèk ekip yo, kalite egzekisyon ak kontrent lojistik chak sit." }, { title: "Achitekti pou moun", text: "Espas yo fèt dapre abitid, klima, kominote ak santiman moun genyen lè yo rete yon kote." }]
+      timeline: [{"title": "1990–1995", "text": "Lisans nan achitekti nan Inivèsite GOC Pòtoprens."}, {"title": "1995–2003", "text": "Konsepsyon achitekti ak sipèvizyon chantye ann Ayiti, soti nan kay rezidansyèl rive nan travay piblik."}, {"title": "2003–2011", "text": "Pratik Ozetazini, nan New York ak Connecticut: desen teknik, konsepsyon rezidansyèl, enteryè, antrepriz ak enspeksyon."}, {"title": "2014–2019", "text": "Direktris jeneral ak Achitèk senior Shelter IT Haiti & USA: pwogram abri ak bilding parasismik nan tout peyi a."}, {"title": "2016", "text": "Kay parasismik Okay, sèl bilding ki te rete kanpe nan zòn nan apre tranblemanntè 2021 la."}, {"title": "2020", "text": "Ekstansyon lejè ki ka demonte pou biwo UCE yo."}, {"title": "Jodi a", "text": "Direksyon MGM Design Planning & Construction, ant Ayiti, New York ak Connecticut."}],
+      values: [{"title": "Rezilyans konstriktif", "text": "Solisyon yo pran an kont risk sismik ak siklonik, materyo ki disponib ak dirabilite travay la."}, {"title": "Metriz teren", "text": "Kowòdinasyon an baze sou eksperyans dirèk ekip yo, kalite egzekisyon ak kontrent lojistik chak sit."}, {"title": "Espas ki fèt pou lavi chak jou", "text": "Espas yo fèt dapre abitid, klima, kominote ak santiman moun genyen lè yo rete yon kote."}]
     },
     us: {
       eyebrow: "Konsepsyon ak planifikasyon rezidansyèl", title: "Yon pakou ameriken ki mare anbisyon konsepsyon ak presizyon teknik.", portraitAlt: "Pòtrè designer rezidansyèl Marie Gaëlle Mentor ak yon rad jòn", portraitCaption: "Marie Gaëlle Mentor, dirijan MGM Design Planning & Construction. NOT A LICENSED ARCHITECT.",
       lead: "Marie Gaëlle Mentor rive Etazini ak fòmasyon nan achitekti ak eksperyans sipèvizyon chantye li te deja bati ann Ayiti. New York ak Connecticut fè li dekouvri lòt kilti konstriksyon, règleman ak fason pou kolabore, pandan yo konfime yon prensip santral: yon bon lide reyisi lè li byen trase, byen kowòdone epi byen bati.",
       storyTitle: "Bati yon pratik ant New York ak Connecticut.",
-      story: [
-        "Chapit pwofesyonèl li Etazini kòmanse nan Queens an 2003. Nan PowerHouse Architect, li travay kòm desenatris epi li aprann tradui entansyon yo nan dokiman achitekti ki presi. Eksperyans sa a ranfòse je li pou pwopòsyon ak detay.",
-        "Ant 2005 ak 2006, li kontinye nan konsepsyon rezidansyèl nan MGM Remodeling and Design nan New York. Wòl li elaji nan planifikasyon ak desizyon pratik ki rann yon kay klè, konfòtab ak realizab.",
-        "An 2006, li antre nan AWA Design Group P.C. nan Stamford, Connecticut. Li patisipe nan pi gwo devlopman rezidansyèl nan yon ekip miltidisiplinè. Plan, elevasyon, ouvèti, sikilasyon ak peyizaj devlope kòm yon sèl lang achitekti.",
-        "Apre sa, li fonde MGM Remodeling and Design nan Hamden, kote li se pwopriyetè, designer enteryè ak kontraktè ant 2009 ak 2010. Eksperyans sa a mete konsepsyon ak egzekisyon an kontak dirèk epi ranfòse kapasite li pou mennen yon pwojè rive nan yon rezilta konkrè.",
-        "Travay li kòm enspektè rezidansyèl nan Institute of Professional Practice nan Woodbridge, ant 2010 ak 2011, ajoute konesans sou kòd, sekirite ak konfòmite. Rigueur teknik la pwoteje moun epi soutni kalite konsepsyon an.",
-        "Ant 2014 ak 2019, li itilize eksperyans sa a ann Ayiti kòm Direktris jeneral ak Achitèk senior Shelter IT Haiti & USA. Depi jiyè 2019, travay li nan New England Outdoor Product kenbe pratik li pre kliyan, materyo ak solisyon ki ka bati. Jodi a, MGM Design Planning & Construction reyini plan rezidansyèl, plan etaj, elevasyon, ekstansyon, renovasyon ak dokiman planifikasyon, nan limit lalwa pèmèt. Marie Gaëlle Mentor pa yon achitèk lisansye Ozetazini.",
-        "Nan kay kole, rezidans miltifamilyal ak kay endividyèl, metòd li kòmanse ak moun ki pral viv nan espas la. Sikilasyon klè, limyè natirèl, materyo dirab ak yon idantite ki respekte kontèks la rete priyorite."
-      ],
-      facts: [{ value: "30+", label: "ane nan konsepsyon ak konstriksyon" }, { value: "NY + CT", label: "eksperyans Etazini" }, { value: "3", label: "lang: angle, franse ak kreyòl" }],
+      story: ["Marie Gaëlle Mentor kòmanse pratik li Ozetazini nan Queens an 2003 kòm desenatris, kote li aprann tradui entansyon konsepsyon yo an dokiman achitekti ki presi. Apre sa, li travay nan konsepsyon rezidansyèl nan New York epi nan Stamford, Connecticut, soti nan kay endividyèl rive nan gwo devlopman miltifamilyal ak ekip miltidisiplinè.", "Pita, li dirije pwòp aktivite renovasyon ak konsepsyon enteryè li nan Hamden kòm pwopriyetè, designer ak kontraktè, epi li travay kòm enspektè rezidansyèl nan Woodbridge. Egzamine kay yo selon kòd, sekirite ak konfòmite ranfòse yon prensip li pote nan chak pwojè: yon bon konsepsyon dwe tou yon bilding ki solid.", "Nan townhouses, rezidans miltifamilyal, ekstansyon ak kay endividyèl, metòd li kòmanse ak moun ki pral viv nan espas la. Sikilasyon klè, limyè natirèl, materyo dirab ak yon idantite ki respekte kontèks la rete priyorite li."],
+      facts: [],
       quote: "Pi bon konsepsyon rezidansyèl la pa sèlman òganize espas; li bay lavi chak jou plis klate, konfò ak yon vrè santiman apatenans.",
-      timeline: [{ title: "1990–1995", text: "Lisans nan achitekti nan Inivèsite GOC Pòtoprens." }, { title: "2003–2006", text: "Kòmansman pratik Etazini kòm desenatris nan PowerHouse Architect, apre sa nan konsepsyon rezidansyèl nan MGM Remodeling and Design." }, { title: "2006–2008", text: "Manm ekip konsepsyon AWA Design Group nan Stamford, avèk kontribisyon sou plan ak devlopman rezidansyèl." }, { title: "2009–2011", text: "Pwopriyetè, designer enteryè ak kontraktè nan Hamden, apre sa enspektè rezidansyèl nan Woodbridge." }, { title: "2014–2019", text: "Direktris jeneral ak Achitèk senior Shelter IT Haiti & USA ann Ayiti." }, { title: "2019–Jodi a", text: "Travay nan konsepsyon rezidansyèl avèk New England Outdoor Product ak direksyon MGM Design Planning & Construction." }],
+      timeline: [],
       values: [{ title: "Entèlijans rezidansyèl", text: "Plan yo òganize selon sikilasyon, limyè, konfò ak fason moun viv toutbon." }, { title: "Klate teknik", text: "Desen, kòd, materyo ak egzijans konstriksyon yo kowòdone pou entansyon an rete klè." }, { title: "Lidèchip kolaboratif", text: "Yon metòd atantif ak dirèk kenbe kliyan ak patnè yo aliyen depi premye lide a rive nan realizasyon an." }]
     }
   }
