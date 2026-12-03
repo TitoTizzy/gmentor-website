@@ -6,15 +6,18 @@
   var assetRoot = body.dataset.root || ".";
   var page = body.dataset.page || "home";
   var labels = {
-    en: { home: "Home", about: "About", projects: "Projects", portfolio: "Portfolio", contact: "Contact", title: "Residential Design & Planning" },
-    fr: { home: "Accueil", about: "À propos", projects: "Réalisations", portfolio: "Portfolio", contact: "Contact", title: "Design résidentiel et planification" },
-    kr: { home: "Akèy", about: "Konsènan", projects: "Pwojè", portfolio: "Pòtfolyo", contact: "Kontak", title: "Konsepsyon ak planifikasyon rezidansyèl" }
+    en: { home: "Home", about: "About", projects: "Projects", services: "Services", portfolio: "Portfolio", contact: "Contact", title: "Residential Design & Planning" },
+    fr: { home: "Accueil", about: "À propos", projects: "Réalisations", services: "Services", portfolio: "Portfolio", contact: "Contact", title: "Design résidentiel et planification" },
+    kr: { home: "Akèy", about: "Konsènan", projects: "Pwojè", services: "Sèvis", portfolio: "Pòtfolyo", contact: "Kontak", title: "Konsepsyon ak planifikasyon rezidansyèl" }
   };
   var pageTitles = {
-    en: { home: "Design across Haiti and the United States", about: "About", projects: "Projects", portfolio: "Portfolio", contact: "Contact", privacy: "Privacy", legal: "Legal Notice", cookies: "Cookies", project: "Project", "404": "Page Not Found" },
-    fr: { home: "Conception entre Haïti et les États-Unis", about: "À propos", projects: "Réalisations", portfolio: "Portfolio", contact: "Contact", privacy: "Confidentialité", legal: "Mentions légales", cookies: "Cookies", project: "Projet", "404": "Page introuvable" },
-    kr: { home: "Konsepsyon ant Ayiti ak Etazini", about: "Konsènan", projects: "Pwojè", portfolio: "Pòtfolyo", contact: "Kontak", privacy: "Konfidansyalite", legal: "Avi legal", cookies: "Cookies", project: "Pwojè", "404": "Paj pa jwenn" }
+    en: { home: "Design across Haiti and the United States", about: "About", projects: "Projects", services: "Services", portfolio: "Portfolio", contact: "Contact", privacy: "Privacy", legal: "Legal Notice", cookies: "Cookies", project: "Project", "404": "Page Not Found" },
+    fr: { home: "Conception entre Haïti et les États-Unis", about: "À propos", projects: "Réalisations", services: "Services", portfolio: "Portfolio", contact: "Contact", privacy: "Confidentialité", legal: "Mentions légales", cookies: "Cookies", project: "Projet", "404": "Page introuvable" },
+    kr: { home: "Konsepsyon ant Ayiti ak Etazini", about: "Konsènan", projects: "Pwojè", services: "Sèvis", portfolio: "Pòtfolyo", contact: "Kontak", privacy: "Konfidansyalite", legal: "Avi legal", cookies: "Cookies", project: "Pwojè", "404": "Paj pa jwenn" }
   };
+
+  var WHATSAPP_URL = "https://wa.me/12038485807";
+  var WHATSAPP_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.3 8.6c.2-.4.6-.4.8 0l.7 1.5c.1.3 0 .5-.2.7l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.7-.2l1.5.7c.4.2.4.6 0 .8-.6.6-1.5.9-2.3.6a7 7 0 0 1-4-4c-.3-.8 0-1.7.5-2.4z" fill="currentColor" stroke="none"/></svg>';
 
   function href(name) {
     return assetRoot + "/" + name;
@@ -29,9 +32,9 @@
     var translated = translations && translations[currentLocale()] && translations[currentLocale()][project.slug];
     var localized = translated ? Object.assign({}, project, translated) : Object.assign({}, project);
     var galleryLabels = {
-      en: { "Étude 3D": "3D study", "Chantier": "Construction", "Réalisation": "Built work", "Vue": "View", "Vue intérieure": "Interior view", "Plan": "Plan", "Coupes": "Sections", "Intérieur": "Interior", "Fondations": "Foundations", "Plan 2 chambres": "Two-bedroom plan", "Plan 3 chambres": "Three-bedroom plan" },
-      fr: { "Built work": "Réalisation", "Construction": "Chantier", "Completed": "Projet achevé", "AI-assisted 3D": "3D assistée par IA", "CAD development": "Développement CAO", "First floor plan": "Plan du rez-de-chaussée", "Front elevation": "Élévation avant", "Landscape": "Paysage", "Interior": "Intérieur", "Basement plan": "Plan du sous-sol", "Floor plans": "Plans", "Elevations": "Élévations" },
-      kr: { "Built work": "Reyalizasyon", "Construction": "Chantye", "Completed": "Pwojè fini", "AI-assisted 3D": "3D ak asistans IA", "CAD development": "Devlopman CAD", "First floor plan": "Plan premye nivo", "Front elevation": "Elevasyon devan", "Landscape": "Peyizaj", "Interior": "Enteryè", "Basement plan": "Plan sousòl", "Floor plans": "Plan yo", "Elevations": "Elevasyon yo", "Étude 3D": "Etid 3D", "Chantier": "Chantye", "Réalisation": "Reyalizasyon", "Vue": "Vi", "Vue intérieure": "Vi enteryè", "Plan": "Plan", "Coupes": "Koup", "Intérieur": "Enteryè", "Fondations": "Fondasyon", "Plan 2 chambres": "Plan 2 chanm", "Plan 3 chambres": "Plan 3 chanm" }
+      en: { "Entrée": "Entrance", "Étude 3D": "3D study", "Chantier": "Construction", "Réalisation": "Built work", "Vue": "View", "Vue intérieure": "Interior view", "Plan": "Plan", "Coupes": "Sections", "Intérieur": "Interior", "Fondations": "Foundations", "Plan 2 chambres": "Two-bedroom plan", "Plan 3 chambres": "Three-bedroom plan" },
+      fr: { "Entrée": "Entrée", "Built work": "Réalisation", "Construction": "Chantier", "Completed": "Projet achevé", "AI-assisted 3D": "3D assistée par IA", "CAD development": "Développement CAO", "First floor plan": "Plan du rez-de-chaussée", "Front elevation": "Élévation avant", "Landscape": "Paysage", "Interior": "Intérieur", "Basement plan": "Plan du sous-sol", "Floor plans": "Plans", "Elevations": "Élévations" },
+      kr: { "Entrée": "Antre", "Built work": "Reyalizasyon", "Construction": "Chantye", "Completed": "Pwojè fini", "AI-assisted 3D": "3D ak asistans IA", "CAD development": "Devlopman CAD", "First floor plan": "Plan premye nivo", "Front elevation": "Elevasyon devan", "Landscape": "Peyizaj", "Interior": "Enteryè", "Basement plan": "Plan sousòl", "Floor plans": "Plan yo", "Elevations": "Elevasyon yo", "Étude 3D": "Etid 3D", "Chantier": "Chantye", "Réalisation": "Reyalizasyon", "Vue": "Vi", "Vue intérieure": "Vi enteryè", "Plan": "Plan", "Coupes": "Koup", "Intérieur": "Enteryè", "Fondations": "Fondasyon", "Plan 2 chambres": "Plan 2 chanm", "Plan 3 chambres": "Plan 3 chanm" }
     };
     localized.gallery = (project.gallery || []).map(function (item, index) {
       var itemTranslation = translated && translated.gallery ? translated.gallery[index] : null;
@@ -78,12 +81,19 @@
         '<img class="theme-logo" src="' + href("assets/mgm-mark-white.png") + '" alt="" width="50" height="50">',
         '<span class="brand-copy"><strong>Marie Gaëlle Mentor</strong><small data-practice-title></small></span></a>',
         '<nav class="main-nav" aria-label="' + shellText.navigation + '" data-nav>',
-        navLink("index.html", "home"), navLink("about.html", "about"), navLink("projects.html", "projects"), navLink("portfolio.html", "portfolio"), navLink("contact.html", "contact"),
+        navLink("index.html", "home"), navLink("about.html", "about"), navLink("projects.html", "projects"), navLink("services.html", "services"), navLink("contact.html", "contact"),
         '<div class="mobile-tools">' + cta + languageTools + themeButton.replace("data-theme-toggle", "data-theme-toggle data-mobile") + '</div>',
         '</nav>',
         '<div class="header-tools">' + languageTools + themeButton + cta,
         '<button class="icon-button nav-toggle" type="button" aria-label="' + shellText.menu + '" aria-expanded="false" data-nav-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16M4 16h16"/></svg></button></div>'
       ].join("");
+    }
+    if (!document.querySelector("[data-whatsapp]")) {
+      var fab = document.createElement("a");
+      fab.className = "whatsapp-fab"; fab.href = WHATSAPP_URL; fab.target = "_blank"; fab.rel = "noopener";
+      fab.setAttribute("data-whatsapp", ""); fab.setAttribute("aria-label", "WhatsApp +1 (203) 848-5807");
+      fab.innerHTML = WHATSAPP_ICON + '<span>WhatsApp</span>';
+      body.appendChild(fab);
     }
     if (footer) {
       var year = new Date().getFullYear();
@@ -91,10 +101,10 @@
         '<div class="footer-cta"><p class="eyebrow" data-i18n data-en="New project" data-fr="Nouveau projet" data-kr="Nouvo pwojè">Nouveau projet</p>' +
         '<h2 data-i18n data-en="Give your ambitions a clear form." data-fr="Donnons une forme claire à vos ambitions." data-kr="Ann bay anbisyon ou yo yon fòm klè.">Donnons une forme claire à vos ambitions.</h2>' +
         '<div class="cta-row"><a class="button button-primary button-arrow" href="' + href("contact.html") + '" data-i18n data-en="Start a project" data-fr="Démarrer un projet" data-kr="Kòmanse yon pwojè">Démarrer un projet</a>' +
-        '<a class="button button-light" href="tel:+12038485807">+1 (203) 848-5807</a></div></div>' +
+        '<a class="button button-light" href="tel:+12038485807">+1 (203) 848-5807</a><a class="button button-light" href="' + WHATSAPP_URL + '" target="_blank" rel="noopener">WhatsApp</a></div></div>' +
         '<div class="footer-cols"><div><h3 data-i18n data-en="Explore" data-fr="Explorer" data-kr="Eksplore">Explorer</h3><ul>' +
-        '<li><a href="' + href("projects.html") + '" data-nav-label="projects"></a></li><li><a href="' + href("portfolio.html") + '" data-nav-label="portfolio"></a></li><li><a href="' + href("about.html") + '" data-nav-label="about"></a></li><li><a href="' + href("contact.html") + '" data-nav-label="contact"></a></li></ul></div>' +
-        '<div><h3>Contact</h3><ul><li><a href="mailto:mariegmentor@gmail.com">mariegmentor@gmail.com</a></li><li><a href="tel:+12038485807">+1 (203) 848-5807</a></li>' +
+        '<li><a href="' + href("projects.html") + '" data-nav-label="projects"></a></li><li><a href="' + href("services.html") + '" data-nav-label="services"></a></li><li><a href="' + href("portfolio.html") + '" data-nav-label="portfolio"></a></li><li><a href="' + href("about.html") + '" data-nav-label="about"></a></li><li><a href="' + href("contact.html") + '" data-nav-label="contact"></a></li></ul></div>' +
+        '<div><h3>Contact</h3><ul><li><a href="mailto:mariegmentor@gmail.com">mariegmentor@gmail.com</a></li><li><a href="tel:+12038485807">+1 (203) 848-5807</a></li><li><a href="' + WHATSAPP_URL + '" target="_blank" rel="noopener">WhatsApp</a></li>' +
         '<li data-i18n data-en="United States · Haiti" data-fr="États-Unis · Haïti" data-kr="Etazini · Ayiti">États-Unis · Haïti</li></ul></div></div>' +
         '<div class="footer-base"><img class="logo-on-dark" src="' + href("assets/mgm-mark-white.png") + '" alt="Marie Gaëlle Mentor" width="46" height="46">' +
         '<p class="footer-note" data-i18n data-en="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Licensed architect in Haiti." data-fr="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti." data-kr="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Achitèk lisansye ann Ayiti.">© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti.</p>' +
@@ -180,7 +190,8 @@
     var grid = document.querySelector("[data-services]");
     if (!grid || !window.MGM_DATA) return;
     grid.innerHTML = window.MGM_DATA.services.map(function (service, index) {
-      return '<article class="service"><span aria-hidden="true">' + (SERVICE_ICONS[index] || SERVICE_ICONS[0]) + '</span><h3 data-i18n data-en="' + service.en + '" data-fr="' + service.fr + '" data-kr="' + service.kr + '">' + service.fr + '</h3></article>';
+      var desc = grid.hasAttribute("data-services-detail") && service.desc ? '<p data-i18n data-en="' + service.desc.en + '" data-fr="' + service.desc.fr + '" data-kr="' + service.desc.kr + '">' + service.desc.fr + '</p>' : '';
+      return '<article class="service"><span aria-hidden="true">' + (SERVICE_ICONS[index] || SERVICE_ICONS[0]) + '</span><div><h3 data-i18n data-en="' + service.en + '" data-fr="' + service.fr + '" data-kr="' + service.kr + '">' + service.fr + '</h3>' + desc + '</div></article>';
     }).join("");
   }
 
@@ -392,11 +403,11 @@
       usa: "Chapter II · United States",
       milestones: "Career milestones",
       principles: "Principles of practice",
-      closingEyebrow: "A unified vision",
-      closingTitle: "Architecture connects every chapter of her professional journey.",
+      closingEyebrow: "Approach",
+      closingTitle: "Many kinds of projects, many places, one standard.",
       closingParagraphs: [
-        "Working between two countries has shaped a practice that observes closely, adapts without sacrificing rigor and recognizes the particular intelligence of every place. Haiti provided direct construction-site experience, resilience and a strong sense of social responsibility. The United States strengthened her technical discipline, knowledge of residential standards and experience of collaborative practice.",
-        "These lessons now inform every commission. Her process begins with careful listening, makes complex decisions understandable and maintains attention from the first conversation through implementation. The objective remains consistent: architecture that serves people well, ages with dignity and holds a meaningful place in their lives."
+        "Her work spans individual homes and contemporary residences, earthquake-resistant housing, townhouses and multifamily buildings, additions and renovations, offices, schools, clinics, shelters and public facilities.",
+        "These projects take place in Port-au-Prince, Pétion-Ville, Laboule, Les Cayes, Pierre Payen, Jacmel, Cap-Haïtien, Fort-Liberté and Léogâne, as well as in New York and in Connecticut, from Stamford to Waterbury and New Britain. Each place brings its own soil, climate, risks, codes and logistics; the method stays the same: listen, understand the site, then carry the intention through to completion."
       ]
     } : locale === "kr" ? {
       eyebrow: "Ayiti · Etazini",
@@ -406,11 +417,11 @@
       usa: "Chapit II · Etazini",
       milestones: "Etap nan karyè a",
       principles: "Prensip travay",
-      closingEyebrow: "Yon vizyon ki ini tout eksperyans yo",
-      closingTitle: "Achitekti mare tout chapit nan pakou pwofesyonèl li.",
+      closingEyebrow: "Apwòch",
+      closingTitle: "Plizyè kalite pwojè, plizyè kote, menm egzijans.",
       closingParagraphs: [
-        "Travay ant de peyi fòme yon pratik ki obsève ak anpil atansyon, ki adapte san li pa pèdi disiplin epi ki rekonèt entèlijans chak kote. Ayiti pote eksperyans dirèk chantye, rezilyans ak responsabilite sosyal. Etazini ranfòse presizyon teknik li ak eksperyans li nan lojman.",
-        "Tout leson sa yo reyini nan chak pwojè. Metòd li kòmanse ak bonjan ekout, rann desizyon konplèks yo klè epi kenbe menm nivo atansyon depi premye konvèsasyon an rive nan realizasyon an."
+        "Travay li kouvri kay endividyèl ak rezidans kontanporen, lojman parasismik, townhouses ak bilding miltifamilyal, ekstansyon ak renovasyon, biwo, lekòl, klinik, abri ak ekipman piblik.",
+        "Pwojè sa yo fèt Pòtoprens, Petyonvil, Laboul, Okay, Pierre Payen, Jakmèl, Okap, Fòlibète ak Leyogàn, epitou New York ak Connecticut, soti Stamford rive Waterbury ak New Britain. Chak kote gen tè li, klima li, risk li, règleman li ak lojistik li; metòd la rete menm: koute, konprann sit la, epi swiv entansyon an jiska realizasyon."
       ]
     } : {
       eyebrow: "Haïti · États-Unis",
@@ -420,35 +431,36 @@
       usa: "Chapitre II · États-Unis",
       milestones: "Repères du parcours",
       principles: "Principes de pratique",
-      closingEyebrow: "Une vision unifiée",
-      closingTitle: "L’architecture relie tous les chapitres de son parcours professionnel.",
+      closingEyebrow: "Approche",
+      closingTitle: "Des projets variés, des lieux multiples, une même exigence.",
       closingParagraphs: [
-        "Le travail entre deux pays a façonné une pratique attentive, adaptable et rigoureuse, capable de reconnaître l’intelligence propre à chaque lieu. Haïti lui a apporté l’expérience immédiate du chantier, la résilience et un profond sens de la responsabilité sociale. Les États-Unis ont renforcé sa discipline technique, sa connaissance des standards résidentiels et son expérience du travail collaboratif.",
-        "Ces apprentissages sont aujourd’hui réunis dans chaque mission. Sa méthode privilégie l’écoute avant le dessin, rend les décisions complexes compréhensibles et maintient une attention constante de la première conversation jusqu’à la réalisation. L’objectif reste de créer une architecture qui serve véritablement les personnes, vieillisse avec dignité et occupe une place significative dans leur vie."
+        "Ses projets couvrent les maisons individuelles et résidences contemporaines, l’habitat parasismique, les maisons de ville et logements multifamiliaux, les extensions et rénovations, les bureaux, écoles, cliniques, shelters et équipements publics.",
+        "Ils prennent place à Port-au-Prince, Pétion-Ville, Laboule, aux Cayes, à Pierre Payen, Jacmel, Cap-Haïtien, Fort-Liberté et Léogâne, comme à New York et au Connecticut, de Stamford à Waterbury et New Britain. Chaque lieu impose son sol, son climat, ses risques, ses règlements et sa logistique ; la méthode reste la même : écouter, comprendre le site, puis suivre l’intention jusqu’à la réalisation."
       ]
     };
 
     function profileSection(profile, heading) {
       var story = (profile.story || [profile.body]).map(function (paragraph) { return '<p>' + paragraph + '</p>'; }).join("");
-      var facts = (profile.facts || []).map(function (fact) { return '<div class="about-fact"><strong>' + fact.value + '</strong><span>' + fact.label + '</span></div>'; }).join("");
       var values = (profile.values || []).map(function (item, index) { return '<article><span>0' + (index + 1) + '</span><div><h3>' + item.title + '</h3><p>' + item.text + '</p></div></article>'; }).join("");
-      var timeline = profile.timeline.map(function (item) { return '<article><h3>' + item.title + '</h3><p>' + item.text + '</p></article>'; }).join("");
       var portrait = profile.chapterPortrait || profile.portrait;
       var portraitAlt = profile.chapterPortraitAlt || profile.portraitAlt;
       var portraitCaption = profile.chapterPortraitCaption || profile.portraitCaption;
       var isPortrait = portrait === profile.portrait;
       var portraitMarkup = isPortrait ? '<figure class="about-portrait"><div class="portrait-stage"><span class="portrait-geometry portrait-geometry-square" aria-hidden="true"></span><span class="portrait-geometry portrait-geometry-circle" aria-hidden="true"></span><span class="portrait-geometry portrait-geometry-line" aria-hidden="true"></span><img src="' + href("images/" + portrait) + '" alt="' + portraitAlt + '"></div><figcaption>' + portraitCaption + '</figcaption></figure>' : '<figure><img src="' + href("images/" + portrait) + '" alt="' + portraitAlt + '"><figcaption>' + portraitCaption + '</figcaption></figure>';
       return '<section class="practice-profile band"><div class="section-heading"><div><p class="eyebrow">' + heading + '</p><h2>' + profile.title + '</h2></div></div>' +
-        '<div class="about-facts" aria-label="' + practiceCopy.milestones + '">' + facts + '</div>' +
         '<div class="about-grid">' + portraitMarkup + '<div class="about-copy glass-panel"><p class="eyebrow">' + profile.eyebrow + '</p><h2>' + profile.storyTitle + '</h2><div class="about-story">' + story + '</div><p class="practice-statement">' + profile.quote + '</p></div></div>' +
-        '<div class="about-history band"><div class="section-heading"><div><p class="eyebrow">' + practiceCopy.milestones + '</p></div></div><div class="timeline">' + timeline + '</div></div>' +
         '<div class="about-values band"><div class="section-heading"><div><p class="eyebrow">' + practiceCopy.principles + '</p></div></div><div class="about-value-list">' + values + '</div></div></section>';
     }
 
+    var haitiProfile = localizedProfile("ht");
+    var facts = (haitiProfile.facts || []).map(function (fact) { return '<div class="about-fact"><strong>' + fact.value + '</strong><span>' + fact.label + '</span></div>'; }).join("");
+    var timeline = (haitiProfile.timeline || []).map(function (item) { return '<article><h3>' + item.title + '</h3><p>' + item.text + '</p></article>'; }).join("");
     var closingStory = practiceCopy.closingParagraphs.map(function (paragraph) { return '<p>' + paragraph + '</p>'; }).join("");
     target.innerHTML = '<header class="page-intro"><p class="eyebrow">' + practiceCopy.eyebrow + '</p><div><h1>' + practiceCopy.title + '</h1><p>' + practiceCopy.lead + '</p></div></header>' +
-      profileSection(localizedProfile("ht"), practiceCopy.haiti) +
+      '<div class="about-facts about-facts-top">' + facts + '</div>' +
+      profileSection(haitiProfile, practiceCopy.haiti) +
       profileSection(localizedProfile("us"), practiceCopy.usa) +
+      '<section class="about-history band"><div class="section-heading"><div><p class="eyebrow">' + practiceCopy.milestones + '</p></div></div><div class="timeline">' + timeline + '</div></section>' +
       '<section class="about-coda band"><div><p class="eyebrow">' + practiceCopy.closingEyebrow + '</p><h2>' + practiceCopy.closingTitle + '</h2></div><div class="about-coda-copy">' + closingStory + '</div></section>';
   }
 
