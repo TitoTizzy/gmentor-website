@@ -20,6 +20,16 @@ for d in DIRS:
     shutil.copytree(os.path.join(ROOT, d), os.path.join(OUT, d))
 open(os.path.join(OUT, ".nojekyll"), "w").close()
 
+# Cache-busting: stamp CSS/JS links with the build version so browsers load the new files
+# after every deploy instead of reusing an old app.js / styles.css from their cache.
+import time
+VERSION = (os.environ.get("GITHUB_SHA") or str(int(time.time())))[:10]
+for f in PAGES:
+    path = os.path.join(OUT, f)
+    html = open(path, encoding="utf-8").read()
+    html = re.sub(r'((?:src|href)="(?:\./)?(?:js|css)/[\w.-]+\.(?:js|css))"', r'\1?v=' + VERSION + '"', html)
+    open(path, "w", encoding="utf-8").write(html)
+
 # Copy only the images actually referenced by the pages, data, scripts or styles.
 text = ""
 for f in PAGES:
