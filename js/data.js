@@ -13,6 +13,16 @@
       }
     },
     {
+      "en": "Construction & site supervision",
+      "fr": "Construction et supervision de chantier",
+      "kr": "Konstriksyon ak sipèvizyon chantye",
+      "desc": {
+        "en": "MGM builds the projects it designs: site teams, materials, schedule and quality control through handover, including earthquake- and hurricane-resistant construction in Haiti.",
+        "fr": "MGM réalise les projets qu’elle conçoit : équipes de chantier, matériaux, calendrier et contrôle de la qualité jusqu’à la livraison, y compris la construction parasismique et anticyclonique en Haïti.",
+        "kr": "MGM bati pwojè li konsevwa yo: ekip chantye, materyo, kalandriye ak kontwòl kalite jiska livrezon, ansanm ak konstriksyon parasismik ak antisiklonik ann Ayiti."
+      }
+    },
+    {
       "en": "Interior design",
       "fr": "Design intérieur",
       "kr": "Konsepsyon enteryè",
