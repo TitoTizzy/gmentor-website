@@ -6,9 +6,9 @@
   var assetRoot = body.dataset.root || ".";
   var page = body.dataset.page || "home";
   var labels = {
-    en: { home: "Home", about: "About", projects: "Projects", services: "Services", portfolio: "Portfolio", contact: "Contact", title: "Residential Design & Planning" },
-    fr: { home: "Accueil", about: "À propos", projects: "Réalisations", services: "Services", portfolio: "Portfolio", contact: "Contact", title: "Design résidentiel et planification" },
-    kr: { home: "Akèy", about: "Konsènan", projects: "Pwojè", services: "Sèvis", portfolio: "Pòtfolyo", contact: "Kontak", title: "Konsepsyon ak planifikasyon rezidansyèl" }
+    en: { home: "Home", about: "About", projects: "Projects", services: "Services", portfolio: "Portfolio", contact: "Contact", title: "Residential Design, Planning & Construction" },
+    fr: { home: "Accueil", about: "À propos", projects: "Réalisations", services: "Services", portfolio: "Portfolio", contact: "Contact", title: "Design résidentiel, planification et construction" },
+    kr: { home: "Akèy", about: "Konsènan", projects: "Pwojè", services: "Sèvis", portfolio: "Pòtfolyo", contact: "Kontak", title: "Konsepsyon, planifikasyon ak konstriksyon rezidansyèl" }
   };
   var pageTitles = {
     en: { home: "Design across Haiti and the United States", about: "About", projects: "Projects", services: "Services", portfolio: "Portfolio", contact: "Contact", privacy: "Privacy", legal: "Legal Notice", cookies: "Cookies", project: "Project", "404": "Page Not Found" },

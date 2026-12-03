@@ -62,7 +62,7 @@
       contact: "Discuss a project",
       featuredImage: "Featured view",
       enlarge: "View full screen",
-      credential: "Residential Design & Planning · Licensed Architect in Haiti"
+      credential: "Residential Design, Planning & Construction · Licensed Architect in Haiti"
     } : locale === "kr" ? {
       label: "Ayiti · Etazini",
       title: "Konsepsyon atravè fwontyè.",
@@ -75,7 +75,7 @@
       contact: "Pale sou yon pwojè",
       featuredImage: "Vi prensipal",
       enlarge: "Gade sou tout ekran an",
-      credential: "Konsepsyon ak planifikasyon rezidansyèl · Achitèk lisansye ann Ayiti"
+      credential: "Konsepsyon, planifikasyon ak konstriksyon rezidansyèl · Achitèk lisansye ann Ayiti"
     } : {
       label: "Haïti · États-Unis",
       title: "La conception au-delà des frontières.",
@@ -88,7 +88,7 @@
       contact: "Parler de votre projet",
       featuredImage: "Vue principale",
       enlarge: "Voir en plein écran",
-      credential: "Design résidentiel et planification · Architecte licenciée en Haïti"
+      credential: "Design résidentiel, planification et construction · Architecte licenciée en Haïti"
     };
     var pages = [
       '<article class="book-page book-cover" data-density="hard"><img src="images/' + escapeHtml(cover.cover) + '" alt=""><div class="book-cover-shade"></div><div class="book-cover-copy"><img class="logo-on-dark" src="assets/mgm-mark-white.png" alt="Marie Gaëlle Mentor"><p>' + copy.label + '</p><h2>Marie Gaëlle Mentor</h2><span>' + copy.credential + '</span></div></article>',

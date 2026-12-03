@@ -65,7 +65,7 @@
   ],
   "profiles": {
     "us": {
-      "eyebrow": "Residential Design & Planning",
+      "eyebrow": "Residential Design, Planning & Construction",
       "title": "An American journey connecting design ambition with technical precision.",
       "portrait": "marie-gaelle-mentor-portrait.webp",
       "portraitAlt": "Portrait of residential designer Marie Gaëlle Mentor wearing yellow",
@@ -509,7 +509,7 @@ window.MGM_DATA.profileLocales = {
   fr: {
     ht: window.MGM_DATA.profiles.ht,
     us: {
-      eyebrow: "Design résidentiel et planification",
+      eyebrow: "Design résidentiel, planification et construction",
       title: "Un parcours américain reliant ambition de conception et précision technique.",
       portraitAlt: "Portrait de la designer résidentielle Marie Gaëlle Mentor portant une tenue jaune",
       portraitCaption: "Marie Gaëlle Mentor, dirigeante de MGM Design Planning & Construction. NOT A LICENSED ARCHITECT.",
@@ -538,7 +538,7 @@ window.MGM_DATA.profileLocales = {
       values: [{"title": "Rezilyans konstriktif", "text": "Solisyon yo pran an kont risk sismik ak siklonik, materyo ki disponib ak dirabilite travay la."}, {"title": "Metriz teren", "text": "Kowòdinasyon an baze sou eksperyans dirèk ekip yo, kalite egzekisyon ak kontrent lojistik chak sit."}, {"title": "Espas ki fèt pou lavi chak jou", "text": "Espas yo fèt dapre abitid, klima, kominote ak santiman moun genyen lè yo rete yon kote."}]
     },
     us: {
-      eyebrow: "Konsepsyon ak planifikasyon rezidansyèl", title: "Yon pakou ameriken ki mare anbisyon konsepsyon ak presizyon teknik.", portraitAlt: "Pòtrè designer rezidansyèl Marie Gaëlle Mentor ak yon rad jòn", portraitCaption: "Marie Gaëlle Mentor, dirijan MGM Design Planning & Construction. NOT A LICENSED ARCHITECT.",
+      eyebrow: "Konsepsyon, planifikasyon ak konstriksyon rezidansyèl", title: "Yon pakou ameriken ki mare anbisyon konsepsyon ak presizyon teknik.", portraitAlt: "Pòtrè designer rezidansyèl Marie Gaëlle Mentor ak yon rad jòn", portraitCaption: "Marie Gaëlle Mentor, dirijan MGM Design Planning & Construction. NOT A LICENSED ARCHITECT.",
       lead: "Marie Gaëlle Mentor rive Etazini ak fòmasyon nan achitekti ak eksperyans sipèvizyon chantye li te deja bati ann Ayiti. New York ak Connecticut fè li dekouvri lòt kilti konstriksyon, règleman ak fason pou kolabore, pandan yo konfime yon prensip santral: yon bon lide reyisi lè li byen trase, byen kowòdone epi byen bati.",
       storyTitle: "Bati yon pratik ant New York ak Connecticut.",
       story: ["Marie Gaëlle Mentor kòmanse pratik li Ozetazini nan Queens an 2003 kòm desenatris, kote li aprann tradui entansyon konsepsyon yo an dokiman achitekti ki presi. Apre sa, li travay nan konsepsyon rezidansyèl nan New York epi nan Stamford, Connecticut, soti nan kay endividyèl rive nan gwo devlopman miltifamilyal ak ekip miltidisiplinè.", "Pita, li dirije pwòp aktivite renovasyon ak konsepsyon enteryè li nan Hamden kòm pwopriyetè, designer ak kontraktè, epi li travay kòm enspektè rezidansyèl nan Woodbridge. Egzamine kay yo selon kòd, sekirite ak konfòmite ranfòse yon prensip li pote nan chak pwojè: yon bon konsepsyon dwe tou yon bilding ki solid.", "Nan townhouses, rezidans miltifamilyal, ekstansyon ak kay endividyèl, metòd li kòmanse ak moun ki pral viv nan espas la. Sikilasyon klè, limyè natirèl, materyo dirab ak yon idantite ki respekte kontèks la rete priyorite li."],
