@@ -408,7 +408,7 @@
         form.reportValidity();
         return;
       }
-      // Static hosting has no server: open a pre-filled email to Mme Mentor so no request is lost.
+      // Sends through /api/contact (Vercel + Resend); falls back to a pre-filled email if the API is unavailable.
       var data = Object.fromEntries(new FormData(form));
       var locale = currentLocale();
       var t = locale === "en" ? { subject: "Project request", name: "Name", email: "Email", phone: "Phone", whatsapp: "WhatsApp", place: "Location", type: "Project type", message: "Message", yes: "Yes", no: "No", status: "Your email app is opening with the request ready to send. If nothing opens, write to mariegmentor@gmail.com or call +1 203-848-5807." }
@@ -426,8 +426,28 @@
         data.description || ""
       ];
       var subject = t.subject + " – " + (data.fullName || "");
-      window.location.href = "mailto:mariegmentor@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
-      if (status) status.textContent = t.status;
+      var sent = locale === "en" ? { sending: "Sending…", ok: "Thank you! Your request has been sent to Marie Gaëlle Mentor. She will reply personally.", } :
+        locale === "kr" ? { sending: "N ap voye…", ok: "Mèsi! Demann ou an rive jwenn Marie Gaëlle Mentor. L ap reponn ou pèsonèlman." } :
+        { sending: "Envoi en cours…", ok: "Merci ! Votre demande a bien été envoyée à Marie Gaëlle Mentor. Elle vous répondra personnellement." };
+      var button = form.querySelector('[type="submit"]');
+      function fallbackToEmail() {
+        window.location.href = "mailto:mariegmentor@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+        if (status) status.textContent = t.status;
+      }
+      if (button) button.disabled = true;
+      if (status) status.textContent = sent.sending;
+      fetch(href("api/contact"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.assign({}, data, { locale: locale })) })
+        .then(function (response) {
+          if (!response.ok) throw new Error("status " + response.status);
+          return response.json();
+        })
+        .then(function (result) {
+          if (!result || !result.ok) throw new Error("not ok");
+          if (status) status.textContent = sent.ok;
+          form.reset();
+        })
+        .catch(fallbackToEmail)
+        .then(function () { if (button) button.disabled = false; });
     });
   }
 
