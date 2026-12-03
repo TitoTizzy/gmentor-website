@@ -520,7 +520,7 @@ window.MGM_DATA.about = {
         "label": "années de pratique en conception et construction"
       },
       {
-        "value": "NY · CT · HA",
+        "value": "NY‑CT‑HA",
         "label": "New York, Connecticut et Haïti"
       },
       {
@@ -549,7 +549,7 @@ window.MGM_DATA.about = {
         "label": "years in design and construction practice"
       },
       {
-        "value": "NY · CT · HA",
+        "value": "NY‑CT‑HA",
         "label": "New York, Connecticut and Haiti"
       },
       {
@@ -578,7 +578,7 @@ window.MGM_DATA.about = {
         "label": "ane pratik nan konsepsyon ak konstriksyon"
       },
       {
-        "value": "NY · CT · HA",
+        "value": "NY‑CT‑HA",
         "label": "New York, Connecticut ak Ayiti"
       },
       {
