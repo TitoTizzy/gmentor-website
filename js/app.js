@@ -97,7 +97,7 @@
         '<a class="button button-light" href="tel:+12038485807">+1 (203) 848-5807</a><a class="button button-light" href="' + WHATSAPP_URL + '" target="_blank" rel="noopener">WhatsApp</a></div></div>' +
         '<div class="footer-cols"><div><h3 data-i18n data-en="Explore" data-fr="Explorer" data-kr="Eksplore">Explorer</h3><ul>' +
         '<li><a href="' + href("projects.html") + '" data-nav-label="projects"></a></li><li><a href="' + href("services.html") + '" data-nav-label="services"></a></li><li><a href="' + href("portfolio.html") + '" data-nav-label="portfolio"></a></li><li><a href="' + href("about.html") + '" data-nav-label="about"></a></li><li><a href="' + href("contact.html") + '" data-nav-label="contact"></a></li></ul></div>' +
-        '<div><h3>Contact</h3><ul><li><a href="mailto:mariegmentor@gmail.com">mariegmentor@gmail.com</a></li><li><a href="tel:+12038485807">+1 (203) 848-5807</a></li><li><a href="' + WHATSAPP_URL + '" target="_blank" rel="noopener">WhatsApp</a></li>' +
+        '<div><h3>Contact</h3><ul><li><a href="mailto:gaelle@mgmdesignplanning.com">gaelle@mgmdesignplanning.com</a></li><li><a href="tel:+12038485807">+1 (203) 848-5807</a></li><li><a href="' + WHATSAPP_URL + '" target="_blank" rel="noopener">WhatsApp</a></li>' +
         '<li data-i18n data-en="United States · Haiti" data-fr="États-Unis · Haïti" data-kr="Etazini · Ayiti">États-Unis · Haïti</li></ul></div></div>' +
         '<div class="footer-base"><img class="logo-on-dark" src="' + href("assets/mgm-mark-white.png") + '" alt="Marie Gaëlle Mentor" width="46" height="46">' +
         '<p class="footer-note" data-i18n data-en="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Licensed architect in Haiti." data-fr="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti." data-kr="© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Achitèk lisansye ann Ayiti.">© ' + year + ' MGM Design Planning & Construction — NOT A LICENSED ARCHITECT. Architecte licenciée en Haïti.</p>' +
@@ -408,46 +408,23 @@
         form.reportValidity();
         return;
       }
-      // Sends through /api/contact (Vercel + Resend); falls back to a pre-filled email if the API is unavailable.
+      // Sends the request to Mme Mentor through /api/contact (Vercel + Resend).
       var data = Object.fromEntries(new FormData(form));
       var locale = currentLocale();
-      var t = locale === "en" ? { subject: "Project request", name: "Name", email: "Email", phone: "Phone", whatsapp: "WhatsApp", place: "Location", type: "Project type", message: "Message", yes: "Yes", no: "No", status: "Your email app is opening with the request ready to send. If nothing opens, write to mariegmentor@gmail.com or call +1 203-848-5807." }
-        : locale === "kr" ? { subject: "Demann pwojè", name: "Non", email: "Imèl", phone: "Telefòn", whatsapp: "WhatsApp", place: "Kote", type: "Kalite pwojè", message: "Mesaj", yes: "Wi", no: "Non", status: "Aplikasyon imèl ou ap louvri ak demann lan pare pou voye. Si anyen pa louvri, ekri mariegmentor@gmail.com oswa rele +1 203-848-5807." }
-        : { subject: "Demande de projet", name: "Nom", email: "Courriel", phone: "Téléphone", whatsapp: "WhatsApp", place: "Lieu", type: "Type de projet", message: "Message", yes: "Oui", no: "Non", status: "Votre messagerie s’ouvre avec la demande prête à envoyer. Si rien ne s’ouvre, écrivez à mariegmentor@gmail.com ou appelez le +1 203-848-5807." };
-      var lines = [
-        t.name + ": " + (data.fullName || ""),
-        t.email + ": " + (data.email || ""),
-        t.phone + ": " + (data.phone || ""),
-        t.whatsapp + ": " + (data.usesWhatsapp ? t.yes : t.no),
-        t.place + ": " + [data.city, data.country].filter(Boolean).join(", "),
-        t.type + ": " + (data.projectType || ""),
-        "",
-        t.message + ":",
-        data.description || ""
-      ];
-      var subject = t.subject + " – " + (data.fullName || "");
-      var sent = locale === "en" ? { sending: "Sending…", ok: "Thank you! Your request has been sent to Marie Gaëlle Mentor. She will reply personally.", } :
-        locale === "kr" ? { sending: "N ap voye…", ok: "Mèsi! Demann ou an rive jwenn Marie Gaëlle Mentor. L ap reponn ou pèsonèlman." } :
-        { sending: "Envoi en cours…", ok: "Merci ! Votre demande a bien été envoyée à Marie Gaëlle Mentor. Elle vous répondra personnellement." };
+      var t = locale === "en" ? { sending: "Sending…", ok: "Thank you! Your request has been sent to Marie Gaëlle Mentor. She will reply personally.", error: "Your request could not be sent. Please try again in a moment, or write to gaelle@mgmdesignplanning.com." }
+        : locale === "kr" ? { sending: "N ap voye…", ok: "Mèsi! Demann ou an rive jwenn Marie Gaëlle Mentor. L ap reponn ou pèsonèlman.", error: "Nou pa t ka voye demann ou an. Tanpri eseye ankò nan yon ti moman, oswa ekri gaelle@mgmdesignplanning.com." }
+        : { sending: "Envoi en cours…", ok: "Merci ! Votre demande a bien été envoyée à Marie Gaëlle Mentor. Elle vous répondra personnellement.", error: "Votre demande n’a pas pu être envoyée. Réessayez dans un instant ou écrivez à gaelle@mgmdesignplanning.com." };
       var button = form.querySelector('[type="submit"]');
-      function fallbackToEmail() {
-        window.location.href = "mailto:mariegmentor@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
-        if (status) status.textContent = t.status;
-      }
       if (button) button.disabled = true;
-      if (status) status.textContent = sent.sending;
+      if (status) status.textContent = t.sending;
       fetch(href("api/contact"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.assign({}, data, { locale: locale })) })
-        .then(function (response) {
-          if (!response.ok) throw new Error("status " + response.status);
-          return response.json();
-        })
-        .then(function (result) {
-          if (!result || !result.ok) throw new Error("not ok");
-          if (status) status.textContent = sent.ok;
-          form.reset();
-        })
-        .catch(fallbackToEmail)
-        .then(function () { if (button) button.disabled = false; });
+        .then(function (response) { return response.json().catch(function () { return {}; }).then(function (result) { return response.ok && result.ok; }); })
+        .catch(function () { return false; })
+        .then(function (sent) {
+          if (status) status.textContent = sent ? t.ok : t.error;
+          if (sent) form.reset();
+          if (button) button.disabled = false;
+        });
     });
   }
 
