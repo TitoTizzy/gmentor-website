@@ -45,13 +45,6 @@
     return localized;
   }
 
-  function localizedProfile(market) {
-    var base = window.MGM_DATA.profiles[market];
-    var locales = window.MGM_DATA.profileLocales;
-    var translated = locales && locales[currentLocale()] && locales[currentLocale()][market];
-    return translated ? Object.assign({}, base, translated) : base;
-  }
-
   window.MGM_LOCALIZE_PROJECT = localizedProject;
 
   function initializePreferences() {
@@ -394,75 +387,15 @@
 
   function renderAbout() {
     var target = document.querySelector("[data-about-content]");
-    if (!target || !window.MGM_DATA || !window.MGM_DATA.profiles) return;
-    var locale = root.dataset.locale || "fr";
-    var practiceCopy = locale === "en" ? {
-      eyebrow: "Haiti · United States",
-      title: "A professional life built between Haiti and the United States.",
-      lead: "Marie Gaëlle Mentor’s career is defined by continuity, adaptability and responsibility, from her architectural education in Port-au-Prince and her first construction sites in Haiti to residential design, inspection and independent practice in New York and Connecticut.",
-      haiti: "Chapter I · Haiti",
-      usa: "Chapter II · United States",
-      milestones: "Career milestones",
-      principles: "Principles of practice",
-      closingEyebrow: "Approach",
-      closingTitle: "Many kinds of projects, many places, one standard.",
-      closingParagraphs: [
-        "Her work spans individual homes and contemporary residences, earthquake-resistant housing, townhouses and multifamily buildings, additions and renovations, offices, schools, clinics, shelters and public facilities.",
-        "These projects take place in Port-au-Prince, Pétion-Ville, Laboule, Les Cayes, Pierre Payen, Jacmel, Cap-Haïtien, Fort-Liberté and Léogâne, as well as in New York and in Connecticut, from Stamford to Waterbury and New Britain. Each place brings its own soil, climate, risks, codes and logistics; the method stays the same: listen, understand the site, then carry the intention through to completion."
-      ]
-    } : locale === "kr" ? {
-      eyebrow: "Ayiti · Etazini",
-      title: "Yon lavi pwofesyonèl bati ant Ayiti ak Etazini.",
-      lead: "Karyè Marie Gaëlle Mentor chita sou kontinite, adaptasyon ak responsabilite, depi fòmasyon li nan achitekti Pòtoprens ak premye chantye li ann Ayiti rive nan konsepsyon rezidansyèl, enspeksyon ak pratik endepandan nan New York ak Connecticut.",
-      haiti: "Chapit I · Ayiti",
-      usa: "Chapit II · Etazini",
-      milestones: "Etap nan karyè a",
-      principles: "Prensip travay",
-      closingEyebrow: "Apwòch",
-      closingTitle: "Plizyè kalite pwojè, plizyè kote, menm egzijans.",
-      closingParagraphs: [
-        "Travay li kouvri kay endividyèl ak rezidans kontanporen, lojman parasismik, townhouses ak bilding miltifamilyal, ekstansyon ak renovasyon, biwo, lekòl, klinik, abri ak ekipman piblik.",
-        "Pwojè sa yo fèt Pòtoprens, Petyonvil, Laboul, Okay, Pierre Payen, Jakmèl, Okap, Fòlibète ak Leyogàn, epitou New York ak Connecticut, soti Stamford rive Waterbury ak New Britain. Chak kote gen tè li, klima li, risk li, règleman li ak lojistik li; metòd la rete menm: koute, konprann sit la, epi swiv entansyon an jiska realizasyon."
-      ]
-    } : {
-      eyebrow: "Haïti · États-Unis",
-      title: "Une vie professionnelle construite entre Haïti et les États-Unis.",
-      lead: "Le parcours de Marie Gaëlle Mentor se distingue par sa continuité, sa capacité d’adaptation et son sens des responsabilités, de sa formation à Port-au-Prince et de ses premiers chantiers en Haïti jusqu’à la conception résidentielle, l’inspection et la pratique indépendante à New York et au Connecticut.",
-      haiti: "Chapitre I · Haïti",
-      usa: "Chapitre II · États-Unis",
-      milestones: "Repères du parcours",
-      principles: "Principes de pratique",
-      closingEyebrow: "Approche",
-      closingTitle: "Des projets variés, des lieux multiples, une même exigence.",
-      closingParagraphs: [
-        "Ses projets couvrent les maisons individuelles et résidences contemporaines, l’habitat parasismique, les maisons de ville et logements multifamiliaux, les extensions et rénovations, les bureaux, écoles, cliniques, shelters et équipements publics.",
-        "Ils prennent place à Port-au-Prince, Pétion-Ville, Laboule, aux Cayes, à Pierre Payen, Jacmel, Cap-Haïtien, Fort-Liberté et Léogâne, comme à New York et au Connecticut, de Stamford à Waterbury et New Britain. Chaque lieu impose son sol, son climat, ses risques, ses règlements et sa logistique ; la méthode reste la même : écouter, comprendre le site, puis suivre l’intention jusqu’à la réalisation."
-      ]
-    };
-
-    function profileSection(profile, heading) {
-      var story = (profile.story || [profile.body]).map(function (paragraph) { return '<p>' + paragraph + '</p>'; }).join("");
-      var values = (profile.values || []).map(function (item, index) { return '<article><span>0' + (index + 1) + '</span><div><h3>' + item.title + '</h3><p>' + item.text + '</p></div></article>'; }).join("");
-      var portrait = profile.chapterPortrait || profile.portrait;
-      var portraitAlt = profile.chapterPortraitAlt || profile.portraitAlt;
-      var portraitCaption = profile.chapterPortraitCaption || profile.portraitCaption;
-      var isPortrait = portrait === profile.portrait;
-      var portraitMarkup = isPortrait ? '<figure class="about-portrait"><div class="portrait-stage"><span class="portrait-geometry portrait-geometry-square" aria-hidden="true"></span><span class="portrait-geometry portrait-geometry-circle" aria-hidden="true"></span><span class="portrait-geometry portrait-geometry-line" aria-hidden="true"></span><img src="' + href("images/" + portrait) + '" alt="' + portraitAlt + '"></div><figcaption>' + portraitCaption + '</figcaption></figure>' : '<figure><img src="' + href("images/" + portrait) + '" alt="' + portraitAlt + '"><figcaption>' + portraitCaption + '</figcaption></figure>';
-      return '<section class="practice-profile band"><div class="section-heading"><div><p class="eyebrow">' + heading + '</p><h2>' + profile.title + '</h2></div></div>' +
-        '<div class="about-grid">' + portraitMarkup + '<div class="about-copy glass-panel"><p class="eyebrow">' + profile.eyebrow + '</p><h2>' + profile.storyTitle + '</h2><div class="about-story">' + story + '</div><p class="practice-statement">' + profile.quote + '</p></div></div>' +
-        '<div class="about-values band"><div class="section-heading"><div><p class="eyebrow">' + practiceCopy.principles + '</p></div></div><div class="about-value-list">' + values + '</div></div></section>';
-    }
-
-    var haitiProfile = localizedProfile("ht");
-    var facts = (haitiProfile.facts || []).map(function (fact) { return '<div class="about-fact"><strong>' + fact.value + '</strong><span>' + fact.label + '</span></div>'; }).join("");
-    var timeline = (haitiProfile.timeline || []).map(function (item) { return '<article><h3>' + item.title + '</h3><p>' + item.text + '</p></article>'; }).join("");
-    var closingStory = practiceCopy.closingParagraphs.map(function (paragraph) { return '<p>' + paragraph + '</p>'; }).join("");
-    target.innerHTML = '<header class="page-intro"><p class="eyebrow">' + practiceCopy.eyebrow + '</p><div><h1>' + practiceCopy.title + '</h1><p>' + practiceCopy.lead + '</p></div></header>' +
+    if (!target || !window.MGM_DATA || !window.MGM_DATA.about) return;
+    var about = window.MGM_DATA.about;
+    var c = about[currentLocale()] || about.fr;
+    var facts = c.facts.map(function (fact) { return '<div class="about-fact"><strong>' + fact.value + '</strong><span>' + fact.label + '</span></div>'; }).join("");
+    var story = c.paragraphs.map(function (paragraph) { return '<p>' + paragraph + '</p>'; }).join("");
+    target.innerHTML = '<header class="page-intro"><p class="eyebrow">' + c.eyebrow + '</p><div><h1>' + c.title + '</h1><p>' + c.lead + '</p></div></header>' +
       '<div class="about-facts about-facts-top">' + facts + '</div>' +
-      profileSection(haitiProfile, practiceCopy.haiti) +
-      profileSection(localizedProfile("us"), practiceCopy.usa) +
-      '<section class="about-history band"><div class="section-heading"><div><p class="eyebrow">' + practiceCopy.milestones + '</p></div></div><div class="timeline">' + timeline + '</div></section>' +
-      '<section class="about-coda band"><div><p class="eyebrow">' + practiceCopy.closingEyebrow + '</p><h2>' + practiceCopy.closingTitle + '</h2></div><div class="about-coda-copy">' + closingStory + '</div></section>';
+      '<section class="about-cv band"><div class="about-grid"><figure class="about-portrait"><div class="portrait-stage"><span class="portrait-geometry portrait-geometry-square" aria-hidden="true"></span><span class="portrait-geometry portrait-geometry-circle" aria-hidden="true"></span><span class="portrait-geometry portrait-geometry-line" aria-hidden="true"></span><img src="' + href("images/" + about.portrait) + '" alt="' + c.portraitAlt + '"></div><figcaption>' + c.portraitCaption + '</figcaption></figure>' +
+      '<div class="about-copy glass-panel"><h2>' + c.heading + '</h2><div class="about-story">' + story + '</div></div></div></section>';
   }
 
   function initializeContact() {
